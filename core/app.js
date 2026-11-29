@@ -5893,11 +5893,44 @@ function courseOwnQuiz(c) {
    takeaways, where it is a retrieval cue instead of an ambush. The only thing
    this handler may now do while a video plays is RECORD (watch-time, progress).
    If a checkpoint is ever wanted again it goes at the end, not at a percentage. */
+/* Our own subtitles (29 Nov 2026). A lesson with no recording in the reader's language plays the base cut;
+   when media/subtitles/<item>/m<N>.<lang>.json exists for that very video, its lines are drawn over the
+   player in the academy's own style. Vimeo's subtitle style (a black box behind every line) cannot be changed
+   from an embedding page, so its track is switched off here, and back on only in Vimeo's full screen, where
+   nothing of ours can be drawn. timeupdate arrives about four times a second, so the clock runs on between. */
+function armSubs(c, mod) {
+  const lang = _lang(), media = c.moduleMedia && c.moduleMedia[mod], pl = vimeoPlayer;
+  if (!pl || !media || modCut(c, mod)) return;
+  fetch(`media/subtitles/${c.id}/m${mod}.${lang}.json`).then(r => r.ok ? r.json() : null).then(j => {
+    if (!j || !Array.isArray(j.cues) || String(j.vimeoId) !== String(media.id)) return;
+    if (pl !== vimeoPlayer || !playing || playing.courseId !== c.id || playing.mod !== mod) return;
+    const el = document.createElement('div'); el.className = 'sub-ov'; vimeoWrap.appendChild(el);
+    const track = on => { try { (on ? pl.enableTextTrack(lang) : pl.disableTextTrack()).catch(() => {}); } catch (e) {} };
+    let at = 0, sec = 0, run = false, rate = 1, k = -2;
+    const show = () => {
+      if (!el.isConnected || pl !== vimeoPlayer) { clearInterval(tick); return; }
+      const s = sec + (run ? (performance.now() - at) / 1000 * rate : 0);
+      const i = j.cues.findIndex(q => s >= q.t0 && s < q.t1);
+      if (i === k) return; k = i;
+      el.textContent = i < 0 ? '' : j.cues[i].text;
+    };
+    const mark = d => { if (d && typeof d.seconds === 'number') { sec = d.seconds; at = performance.now(); } show(); };
+    const tick = setInterval(show, 80);
+    pl.on('timeupdate', mark); pl.on('seeked', mark);
+    pl.on('play', d => { run = true; mark(d); }); pl.on('pause', d => { run = false; mark(d); });
+    pl.on('bufferstart', () => { run = false; }); pl.on('bufferend', () => { at = performance.now(); run = true; });
+    pl.on('playbackratechange', d => { if (d && d.playbackRate) rate = d.playbackRate; });
+    pl.on('fullscreenchange', d => { const full = !!(d && d.fullscreen); el.hidden = full; track(full); });
+    pl.getPaused().then(p => { run = !p; at = performance.now(); }).catch(() => {});
+    track(false);
+  }).catch(() => {});
+}
 function armVimeo(c, mod) {
   loadVimeoSDK().then(() => {
     const ifr = vimeoWrap.querySelector('iframe');
     if (!ifr || !window.Vimeo || !playing || playing.courseId !== c.id || playing.mod !== mod) return;
     try { vimeoPlayer = new Vimeo.Player(ifr); } catch (e) { return; }
+    armSubs(c, mod);
     if (_seekTo) { const t = _seekTo; _seekTo = null; vimeoPlayer.setCurrentTime(t).catch(() => {}); }
     let done = false;
     if (watchEv && watchEv.key === c.id + ':' + mod) watchEv.method = 'vimeo-timeupdate';
