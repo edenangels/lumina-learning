@@ -1,0 +1,1314 @@
+{
+"language": "pt",
+"vimeoId": "1058001287",
+"module": 1,
+"title": "ESIP · The Framework",
+"source": "translated into European Portuguese from the Vimeo English captions, 29 Nov 2026; not yet reviewed by a Portuguese speaker",
+"cues": [
+{
+"t0": 1.47,
+"t1": 5.49,
+"text": "Olá, fala o John. Sejam muito\nbem-vindos ao modelo CAM,"
+},
+{
+"t0": 5.51,
+"t1": 8.76,
+"text": "também conhecido como ESIP."
+},
+{
+"t0": 8.95,
+"t1": 13.32,
+"text": "É um modelo que usamos aqui na EdenRise"
+},
+{
+"t0": 13.41,
+"t1": 18.21,
+"text": "e que, à primeira vista,\nparece muito simples."
+},
+{
+"t0": 18.39,
+"t1": 24.38,
+"text": "E é simples, mas é também extremamente\npoderoso para vos ajudar,"
+},
+{
+"t0": 24.43,
+"t1": 29.02,
+"text": "a vocês e a nós como equipa, a\nfazer melhor o nosso trabalho,"
+},
+{
+"t0": 29.07,
+"t1": 34.71,
+"text": "a trabalhar em equipa e a crescer como\npessoas e como profissionais."
+},
+{
+"t0": 34.76,
+"t1": 39.18,
+"text": "É uma ferramenta muito poderosa,\nque traz tanta clareza"
+},
+{
+"t0": 39.23,
+"t1": 45.01,
+"text": "que, à medida que a aprendem e a\npercorrem, vão ganhar mais sabedoria."
+},
+{
+"t0": 45.06,
+"t1": 49.45,
+"text": "Vão perceber melhor o que se passa\nquando estão a trabalhar"
+},
+{
+"t0": 49.47,
+"t1": 53.82,
+"text": "e a colaborar com outros, no vosso\ntrabalho, e como fazer melhor."
+},
+{
+"t0": 53.87,
+"t1": 59.83,
+"text": "Nem gosto da palavra «trabalho»; chamem-lhe\nantes o vosso propósito na EdenRise."
+},
+{
+"t0": 59.88,
+"t1": 62.5,
+"text": "É uma palavra mais bonita e mais forte."
+},
+{
+"t0": 62.55,
+"t1": 66.09,
+"text": "Vamos explorar isto juntos ao\nlongo deste modelo."
+},
+{
+"t0": 66.14,
+"t1": 68.78,
+"text": "A senhora que veem no ecrã\nchama-se Sharon Pearson."
+},
+{
+"t0": 68.83,
+"t1": 71.14,
+"text": "É minha mentora há muitos anos."
+},
+{
+"t0": 71.19,
+"t1": 74.26,
+"text": "Trabalhei bastante com ela pessoalmente,"
+},
+{
+"t0": 74.31,
+"t1": 78.33,
+"text": "e ela criou uma das escolas de coaching\nmais bem-sucedidas do mundo,"
+},
+{
+"t0": 78.34,
+"t1": 81.17,
+"text": "que já ajudou milhares e\nmilhares de coaches."
+},
+{
+"t0": 81.22,
+"t1": 85.44,
+"text": "E este modelo que vos vou\nmostrar já ajudou todo o tipo"
+},
+{
+"t0": 85.44,
+"t1": 88.2,
+"text": "de organizações a ter sucesso: igrejas,"
+},
+{
+"t0": 88.2,
+"t1": 93.6,
+"text": "organizações de solidariedade,\nempresas de alto desempenho,"
+},
+{
+"t0": 94.0,
+"t1": 97.93,
+"text": "empresas de muitos milhões,\ntodo o tipo de negócios."
+},
+{
+"t0": 97.98,
+"t1": 101.45,
+"text": "Todo o tipo de organizações\nbeneficiou imenso deste modelo."
+},
+{
+"t0": 101.5,
+"t1": 106.08,
+"text": "Aliás, já foi até aplicado em países\ncomo a Birmânia, Myanmar,"
+},
+{
+"t0": 106.13,
+"t1": 109.33,
+"text": "para ajudar o governo a\nreestruturar-se com este modelo."
+},
+{
+"t0": 109.38,
+"t1": 112.26,
+"text": "É um sistema muito poderoso, que\nvos vou mostrar agora."
+},
+{
+"t0": 112.31,
+"t1": 115.14,
+"text": "Estou entusiasmado por vos mostrar isto."
+},
+{
+"t0": 115.19,
+"t1": 118.65,
+"text": "Vai ajudar-vos se forem pessoas que adoram"
+},
+{
+"t0": 118.66,
+"t1": 122.77,
+"text": "crescer e que querem mesmo\nprosperar aqui na EdenRise."
+},
+{
+"t0": 122.77,
+"t1": 124.37,
+"text": "Vamos explorá-lo juntos."
+},
+{
+"t0": 124.42,
+"t1": 127.29,
+"text": "Vou só deslizar até esta secção aqui."
+},
+{
+"t0": 127.34,
+"t1": 131.53,
+"text": "Agora, convido-vos a carregar na pausa"
+},
+{
+"t0": 131.53,
+"t1": 133.61,
+"text": "para poderem ler isto com calma."
+},
+{
+"t0": 133.66,
+"t1": 138.42,
+"text": "Depois de lerem tudo, continuamos\ne eu explico-vos melhor."
+},
+{
+"t0": 138.47,
+"t1": 141.72,
+"text": "Carreguem agora na pausa."
+},
+{
+"t0": 144.37,
+"t1": 148.17,
+"text": "Bem-vindos de volta. Vamos\ncomeçar pelo ambiente."
+},
+{
+"t0": 148.22,
+"t1": 151.71,
+"text": "Tudo começa pelo ambiente. E\no que é o ambiente?"
+},
+{
+"t0": 151.76,
+"t1": 154.85,
+"text": "Aqui, temos a cultura da organização."
+},
+{
+"t0": 154.95,
+"t1": 157.81,
+"text": "E a cultura é: como se sente um lugar?"
+},
+{
+"t0": 157.81,
+"t1": 162.44,
+"text": "Qual é a vibração, a sensação que\ntêm ao entrar num café,"
+},
+{
+"t0": 162.49,
+"t1": 165.26,
+"text": "numa empresa ou em casa de alguém?"
+},
+{
+"t0": 165.31,
+"t1": 168.45,
+"text": "Estão a entrar numa\natmosfera, numa cultura."
+},
+{
+"t0": 169.0,
+"t1": 173.07,
+"text": "E essa cultura é feita de muitas coisas."
+},
+{
+"t0": 173.12,
+"t1": 176.14,
+"text": "Por exemplo: qual é a visão e o\npropósito para que trabalham?"
+},
+{
+"t0": 176.19,
+"t1": 178.92,
+"text": "Se entrarem numa empresa onde\ntudo gira à volta de"
+},
+{
+"t0": 178.97,
+"t1": 184.19,
+"text": "ganhar dinheiro e vencer, é uma\ncultura agressiva, competitiva."
+},
+{
+"t0": 184.24,
+"t1": 187.45,
+"text": "Não é necessariamente uma\ncultura saudável, diria eu."
+},
+{
+"t0": 187.5,
+"t1": 193.41,
+"text": "Mas se entrarem noutra cultura, noutro\nambiente, onde o propósito é"
+},
+{
+"t0": 193.41,
+"t1": 196.29,
+"text": "criar ligação, inspirar os outros,"
+},
+{
+"t0": 196.34,
+"t1": 201.05,
+"text": "fazer a diferença no mundo, a frequência, a\nenergia, é muito diferente."
+},
+{
+"t0": 201.1,
+"t1": 205.29,
+"text": "É este o ambiente que mantemos\nenquanto indivíduos"
+},
+{
+"t0": 205.34,
+"t1": 210.72,
+"text": "e em conjunto, como empresa ou\ncomo qualquer organização."
+},
+{
+"t0": 211.03,
+"t1": 214.14,
+"text": "Dentro disso, há também os\nobjetivos da empresa."
+},
+{
+"t0": 214.19,
+"t1": 216.38,
+"text": "Dei o exemplo: tudo gira à\nvolta do dinheiro"
+},
+{
+"t0": 216.43,
+"t1": 220.77,
+"text": "ou tudo gira à volta de criar uma\nexperiência incrível para o cliente."
+},
+{
+"t0": 220.82,
+"t1": 224.21,
+"text": "Esse é o objetivo principal, e\nele muda a vossa atitude."
+},
+{
+"t0": 224.26,
+"t1": 228.98,
+"text": "Aqui entram também coisas que não estão no\necrã, como as atitudes que trazem"
+},
+{
+"t0": 229.03,
+"t1": 230.85,
+"text": "e as crenças que têm."
+},
+{
+"t0": 230.99,
+"t1": 234.82,
+"text": "Aqui aparece também a aptidão emocional."
+},
+{
+"t0": 234.87,
+"t1": 237.89,
+"text": "O que é? É a vossa consciência emocional."
+},
+{
+"t0": 237.94,
+"t1": 241.36,
+"text": "Conseguem perceber quando\nalguém está mais em baixo?"
+},
+{
+"t0": 241.47,
+"t1": 244.73,
+"text": "São emocionalmente muito\nfrios? Estão desligados?"
+},
+{
+"t0": 244.78,
+"t1": 248.42,
+"text": "Outra forma de ver isto é a\ninteligência emocional."
+},
+{
+"t0": 248.47,
+"t1": 252.66,
+"text": "Qual é, então, a inteligência\nemocional da equipa?"
+},
+{
+"t0": 252.71,
+"t1": 254.49,
+"text": "Tudo isto faz parte do ambiente."
+},
+{
+"t0": 254.49,
+"t1": 256.89,
+"text": "Há muito mais para dizer,"
+},
+{
+"t0": 256.94,
+"t1": 261.85,
+"text": "mas, para este vídeo de\nintrodução, o ambiente é isto."
+},
+{
+"t0": 262.46,
+"t1": 269.07,
+"text": "O ambiente, que também podem ver como a\nconsciência coletiva, determina ainda"
+},
+{
+"t0": 269.12,
+"t1": 273.0,
+"text": "que sistemas precisamos de\nter a funcionar."
+},
+{
+"t0": 273.14,
+"t1": 279.57,
+"text": "É a estrutura: os sistemas necessários para\nalcançarmos a nossa visão e propósito."
+},
+{
+"t0": 279.62,
+"t1": 284.01,
+"text": "Se o nosso propósito for, sei\nlá, resgatar mil crianças"
+},
+{
+"t0": 284.06,
+"t1": 288.95,
+"text": "e ajudá-las, ou criar experiências incríveis\npara as pessoas aqui na EdenRise,"
+},
+{
+"t0": 289.0,
+"t1": 293.26,
+"text": "seja o que for, essa é a nossa visão, o\nnosso propósito, a nossa missão."
+},
+{
+"t0": 293.31,
+"t1": 296.33,
+"text": "Claro que depois aprofundamos\na missão e a visão,"
+},
+{
+"t0": 296.38,
+"t1": 301.18,
+"text": "mas, para simplificar: é essa a nossa visão\ne missão, e queremos cumpri-la bem."
+},
+{
+"t0": 301.23,
+"t1": 304.31,
+"text": "A estrutura é: e como é que o vamos fazer?"
+},
+{
+"t0": 304.36,
+"t1": 308.29,
+"text": "Quais são as peças? Quais são os\nelementos estruturais?"
+},
+{
+"t0": 308.38,
+"t1": 313.2,
+"text": "É como num carro: têm a visão de o\nconduzir até um destino."
+},
+{
+"t0": 313.23,
+"t1": 314.97,
+"text": "Essa é a visão, o propósito."
+},
+{
+"t0": 315.02,
+"t1": 318.04,
+"text": "Mas o carro tem cerca de 30\n000 peças estruturais."
+},
+{
+"t0": 318.39,
+"t1": 320.06,
+"text": "É isso que vos leva lá."
+},
+{
+"t0": 320.11,
+"t1": 323.09,
+"text": "Por isso, a estrutura é\nmesmo muito importante."
+},
+{
+"t0": 323.26,
+"t1": 327.1,
+"text": "Muitas vezes, pessoas imaturas, que\nainda não se desenvolveram,"
+},
+{
+"t0": 327.15,
+"t1": 329.61,
+"text": "têm visões lindas, mas são\nmuito preguiçosas"
+},
+{
+"t0": 329.62,
+"t1": 331.94,
+"text": "e desleixadas com as estruturas,"
+},
+{
+"t0": 331.99,
+"t1": 335.38,
+"text": "e acabam por não alcançar o que querem."
+},
+{
+"t0": 335.43,
+"t1": 337.53,
+"text": "Como no exemplo do carro:"
+},
+{
+"t0": 337.58,
+"t1": 342.18,
+"text": "precisam de todas essas peças para chegar\nao destino. É bastante simples."
+},
+{
+"t0": 342.23,
+"t1": 347.36,
+"text": "Dentro da componente da\nestrutura, temos coisas como"
+},
+{
+"t0": 348.68,
+"t1": 351.7,
+"text": "os KPI. O que é um KPI? Um\nindicador-chave de desempenho."
+},
+{
+"t0": 351.75,
+"t1": 355.53,
+"text": "É, no fundo, uma medida daquilo\nque estamos a avaliar."
+},
+{
+"t0": 355.88,
+"t1": 359.21,
+"text": "Olhamos para coisas como: como medimos?"
+},
+{
+"t0": 359.26,
+"t1": 361.55,
+"text": "Porque medimos? Quando medimos?"
+},
+{
+"t0": 361.6,
+"t1": 364.78,
+"text": "Quais são os passos para alcançar algo?"
+},
+{
+"t0": 364.83,
+"t1": 367.4,
+"text": "Quais são as listas de\nverificação, os planos,"
+},
+{
+"t0": 367.43,
+"t1": 371.84,
+"text": "as políticas, os manuais sobre\ncomo conduzir o trator?"
+},
+{
+"t0": 371.89,
+"t1": 374.16,
+"text": "Talvez um pequeno vídeo de demonstração."
+},
+{
+"t0": 374.21,
+"t1": 378.09,
+"text": "Todas estas são peças estruturais que\najudam tudo a funcionar melhor."
+},
+{
+"t0": 378.14,
+"t1": 381.89,
+"text": "Essa é a estrutura. Ora, 80 %\ndo coaching empresarial"
+},
+{
+"t0": 381.96,
+"t1": 385.21,
+"text": "acontece dentro das duas\nprimeiras componentes."
+},
+{
+"t0": 385.26,
+"t1": 387.93,
+"text": "Se tiverem uma cultura muito\nboa, uma boa visão,"
+},
+{
+"t0": 387.95,
+"t1": 389.94,
+"text": "boas crenças, um ótimo ambiente,"
+},
+{
+"t0": 389.99,
+"t1": 394.01,
+"text": "e estruturas e sistemas excelentes,\ncom uma equipa que os usa,"
+},
+{
+"t0": 394.06,
+"t1": 396.41,
+"text": "os implementa e os aperfeiçoa,"
+},
+{
+"t0": 396.7,
+"t1": 399.0,
+"text": "têm uns 80 % do sucesso."
+},
+{
+"t0": 399.19,
+"t1": 404.02,
+"text": "É aí que acontece a maior parte do sucesso:\nnessas duas primeiras componentes"
+},
+{
+"t0": 404.07,
+"t1": 405.5,
+"text": "que estamos a explorar."
+},
+{
+"t0": 405.55,
+"t1": 409.62,
+"text": "Passemos então à número\ntrês: a implementação."
+},
+{
+"t0": 409.67,
+"t1": 413.45,
+"text": "Aqui perguntamos: que sistemas\nsão realmente usados?"
+},
+{
+"t0": 413.55,
+"t1": 418.09,
+"text": "Podemos pôr sistemas a funcionar na\nempresa ou na organização,"
+},
+{
+"t0": 418.14,
+"t1": 421.3,
+"text": "e as pessoas dizem: «Eu não tenho\nde usar esses sistemas."
+},
+{
+"t0": 421.35,
+"t1": 422.85,
+"text": "Sou especial, sou único."
+},
+{
+"t0": 422.9,
+"t1": 425.36,
+"text": "Não me sinto bem a usar esses sistemas."
+},
+{
+"t0": 425.61,
+"t1": 428.26,
+"text": "Não quero.» Isso é um problema cultural:"
+},
+{
+"t0": 428.31,
+"t1": 429.99,
+"text": "voltamos ao ambiente."
+},
+{
+"t0": 430.04,
+"t1": 434.14,
+"text": "Porque a pergunta aqui é: o que\nestá realmente a ser usado?"
+},
+{
+"t0": 434.19,
+"t1": 439.21,
+"text": "Não os usamos? Ou usamo-los\numas vezes e outras não?"
+},
+{
+"t0": 439.26,
+"t1": 441.5,
+"text": "E como é que estão a ser usados?"
+},
+{
+"t0": 441.55,
+"t1": 443.53,
+"text": "Como acedemos a estes sistemas?"
+},
+{
+"t0": 443.58,
+"t1": 445.4,
+"text": "Essa é a componente da implementação."
+},
+{
+"t0": 445.45,
+"t1": 449.09,
+"text": "Temos questões como: como se\nensinam estes sistemas"
+},
+{
+"t0": 449.14,
+"t1": 452.42,
+"text": "e como se avalia o sucesso\ne a aprendizagem?"
+},
+{
+"t0": 452.47,
+"t1": 459.01,
+"text": "Ou seja: como é que a liderança ajuda os\noutros a aceder a estes sistemas?"
+},
+{
+"t0": 459.06,
+"t1": 460.62,
+"text": "Como os apoiamos a usá-los?"
+},
+{
+"t0": 460.67,
+"t1": 464.45,
+"text": "De que forma os usam? E\ndepois temos as pessoas."
+},
+{
+"t0": 464.78,
+"t1": 466.3,
+"text": "Pessoas somos todos nós."
+},
+{
+"t0": 466.35,
+"t1": 468.97,
+"text": "Sem nós não há empresa, não há equipa."
+},
+{
+"t0": 469.02,
+"t1": 471.06,
+"text": "Todos fazemos parte disso."
+},
+{
+"t0": 471.11,
+"t1": 475.48,
+"text": "Mas, neste modelo ESIP, neste modelo CAM,"
+},
+{
+"t0": 475.58,
+"t1": 477.83,
+"text": "a pergunta que fazemos aqui é:"
+},
+{
+"t0": 477.88,
+"t1": 482.29,
+"text": "que formação recebeu a pessoa sobre\na estrutura e os sistemas?"
+},
+{
+"t0": 482.55,
+"t1": 486.14,
+"text": "Normalmente, se já são mais\navançados e têm muito sucesso,"
+},
+{
+"t0": 486.19,
+"t1": 492.3,
+"text": "espera-se que tragam sistemas\ninteligentes para a empresa."
+},
+{
+"t0": 492.35,
+"t1": 497.39,
+"text": "Mas se forem muito juniores,\nnum nível mais inicial,"
+},
+{
+"t0": 497.44,
+"t1": 502.6,
+"text": "precisam de uma organização com sistemas que\nvos apoiem para poderem arrancar."
+},
+{
+"t0": 502.7,
+"t1": 507.51,
+"text": "Os profissionais de alto nível, que\ncostumam ter salários maiores,"
+},
+{
+"t0": 507.56,
+"t1": 511.01,
+"text": "trazem uma enorme sofisticação, sistemas"
+},
+{
+"t0": 511.06,
+"t1": 515.42,
+"text": "e conhecimento que fazem a organização\nsaltar para um nível mais alto."
+},
+{
+"t0": 515.47,
+"t1": 519.07,
+"text": "Já os que estão num nível mais inicial"
+},
+{
+"t0": 519.12,
+"t1": 523.72,
+"text": "vão aprendendo, melhorando e desenvolvendo\nsistemas à medida que crescem."
+},
+{
+"t0": 524.23,
+"t1": 527.82,
+"text": "Então a pergunta aqui é: que\napoio existe? Neste momento,"
+},
+{
+"t0": 527.87,
+"t1": 531.59,
+"text": "estão a receber este sistema que vos\nensino: um sistema de pensamento,"
+},
+{
+"t0": 531.64,
+"t1": 535.64,
+"text": "de abordar problemas e de\ndiagnosticar problemas."
+},
+{
+"t0": 535.67,
+"t1": 537.57,
+"text": "Já explico melhor."
+},
+{
+"t0": 537.72,
+"t1": 540.82,
+"text": "Tudo isto acontece na secção das pessoas."
+},
+{
+"t0": 540.87,
+"t1": 545.45,
+"text": "E a pergunta é: a equipa recebe o apoio\nde que precisa para crescer?"
+},
+{
+"t0": 545.5,
+"t1": 548.61,
+"text": "A EdenRise é aquilo a que chamamos uma\ncultura de alto crescimento."
+},
+{
+"t0": 548.66,
+"t1": 553.97,
+"text": "Voltando ao ambiente: aqui,\nadoramos crescer."
+},
+{
+"t0": 554.59,
+"t1": 557.07,
+"text": "Acreditamos que somos eternos aprendizes."
+},
+{
+"t0": 557.12,
+"t1": 561.55,
+"text": "Que estamos verdes e a crescer.\nA vida é crescimento."
+},
+{
+"t0": 561.6,
+"t1": 564.8,
+"text": "Aliás, na psicologia das necessidades\nhumanas, uma das principais"
+},
+{
+"t0": 564.8,
+"t1": 568.94,
+"text": "é a necessidade de crescer, de sentir\nprogresso e desenvolvimento."
+},
+{
+"t0": 568.99,
+"t1": 573.43,
+"text": "Em contrapartida, há pessoas que\nnão gostam de crescer."
+},
+{
+"t0": 573.48,
+"t1": 578.03,
+"text": "Gostam de estar confortáveis, preguiçosas, a\nfazer só o mínimo para se safarem."
+},
+{
+"t0": 578.08,
+"t1": 581.15,
+"text": "Não somos assim na EdenRise.\nAdoramos crescer."
+},
+{
+"t0": 581.2,
+"t1": 583.94,
+"text": "É mais divertido, interessante\ne entusiasmante."
+},
+{
+"t0": 583.99,
+"t1": 588.18,
+"text": "E a forma de crescer é\ngarantir que têm mentoria,"
+},
+{
+"t0": 588.23,
+"t1": 591.9,
+"text": "acesso a formações e sistemas como este,"
+},
+{
+"t0": 591.95,
+"t1": 596.43,
+"text": "e que estão dispostos, a nível\npessoal, a receber feedback."
+},
+{
+"t0": 596.48,
+"t1": 599.19,
+"text": "Esta é talvez uma das\ncomponentes mais importantes:"
+},
+{
+"t0": 599.24,
+"t1": 605.25,
+"text": "a disponibilidade para ver o feedback como,\natrevo-me a dizer, amor, ou crescimento,"
+},
+{
+"t0": 605.3,
+"t1": 608.85,
+"text": "ou aquilo que me ajuda a\navançar para o meu destino."
+},
+{
+"t0": 609.11,
+"t1": 614.46,
+"text": "Porque digo isto? Trabalhei anos com\nlíderes e atletas profissionais,"
+},
+{
+"t0": 614.51,
+"t1": 616.15,
+"text": "e é a primeira coisa que avalio:"
+},
+{
+"t0": 616.2,
+"t1": 618.21,
+"text": "qual é a recetividade da\npessoa ao feedback?"
+},
+{
+"t0": 618.23,
+"t1": 619.37,
+"text": "Adora-o? Gosta dele?"
+},
+{
+"t0": 619.37,
+"t1": 622.33,
+"text": "Contrai-se na fisiologia, no\ncorpo, ou expande-se?"
+},
+{
+"t0": 622.33,
+"t1": 625.13,
+"text": "Fica entusiasmada? Usa-o?\nPõe-no em prática?"
+},
+{
+"t0": 625.18,
+"t1": 629.22,
+"text": "Volta para contar como esse\nfeedback a ajudou?"
+},
+{
+"t0": 629.27,
+"t1": 633.45,
+"text": "É isto que lhe permite\ncrescer, desenvolver-se."
+},
+{
+"t0": 633.59,
+"t1": 635.73,
+"text": "Por isso é mesmo muito importante"
+},
+{
+"t0": 635.73,
+"t1": 639.0,
+"text": "que recebam esse feedback,\nou que o procurem."
+},
+{
+"t0": 639.11,
+"t1": 641.45,
+"text": "Essa é a componente das pessoas."
+},
+{
+"t0": 641.5,
+"t1": 644.61,
+"text": "E é esta a visão geral do ESIP."
+},
+{
+"t0": 644.66,
+"t1": 648.54,
+"text": "Vão ver que, sempre que surgirem\nproblemas, enquanto líderes,"
+},
+{
+"t0": 648.59,
+"t1": 652.18,
+"text": "e estão a ver isto porque foram\nconvidados a liderar"
+},
+{
+"t0": 652.23,
+"t1": 656.94,
+"text": "e a crescer, vão conseguir diagnosticá-\nlos através destes quatro silos."
+},
+{
+"t0": 656.99,
+"t1": 660.24,
+"text": "O problema está nas crenças de\nalguém, na atitude?"
+},
+{
+"t0": 660.41,
+"t1": 661.93,
+"text": "Falta-lhe visão?"
+},
+{
+"t0": 661.98,
+"t1": 665.6,
+"text": "Está emocionalmente desligado?"
+},
+{
+"t0": 665.65,
+"t1": 668.08,
+"text": "Ou tem ótima atitude e visão,"
+},
+{
+"t0": 668.1,
+"t1": 670.85,
+"text": "está pronto a arrancar, mas\nfalta-lhe estrutura?"
+},
+{
+"t0": 670.9,
+"t1": 674.0,
+"text": "Não tem sistemas e estruturas\nsuficientes para o apoiar."
+},
+{
+"t0": 674.01,
+"t1": 677.29,
+"text": "Ou talvez lhe faltem os sistemas,\na formação e a mentoria"
+},
+{
+"t0": 677.34,
+"t1": 679.29,
+"text": "da componente das pessoas."
+},
+{
+"t0": 679.34,
+"t1": 684.53,
+"text": "Ou talvez seja alguém que gosta do\nabstrato e do filosófico,"
+},
+{
+"t0": 684.58,
+"t1": 686.6,
+"text": "mas não de pôr mãos à obra e trabalhar."
+},
+{
+"t0": 686.62,
+"t1": 690.84,
+"text": "Gosta de falar muito, de raciocinar, e\nde ficar nesse espaço."
+},
+{
+"t0": 690.89,
+"t1": 694.51,
+"text": "Não é, portanto, uma pessoa de\nimplementação, de fazer acontecer."
+},
+{
+"t0": 695.22,
+"t1": 699.41,
+"text": "Assim podem diagnosticar-se a vocês\npróprios e avaliar também quem lideram,"
+},
+{
+"t0": 699.46,
+"t1": 704.39,
+"text": "mas dá-vos ainda uma janela fantástica para\ndiagnosticar onde as coisas correm mal,"
+},
+{
+"t0": 704.45,
+"t1": 708.33,
+"text": "onde as coisas não foram planeadas\nou não foram comunicadas."
+},
+{
+"t0": 708.38,
+"t1": 710.72,
+"text": "Claro que podemos\naprofundar isto muito mais,"
+},
+{
+"t0": 710.77,
+"t1": 713.48,
+"text": "mas é uma ferramenta muito útil"
+},
+{
+"t0": 713.66,
+"t1": 717.04,
+"text": "para olhar para qualquer organização\nde que venham a fazer parte,"
+},
+{
+"t0": 717.04,
+"t1": 721.97,
+"text": "seja aqui na EdenRise ou num clube social,"
+},
+{
+"t0": 722.02,
+"t1": 726.5,
+"text": "ou em qualquer grupo ou comunidade em\nque se envolvam. Esta sabedoria,"
+},
+{
+"t0": 726.55,
+"t1": 729.97,
+"text": "esta formação, vai ajudar-vos imenso."
+},
+{
+"t0": 730.02,
+"t1": 732.72,
+"text": "É quase como ter óculos de raios X"
+},
+{
+"t0": 732.9,
+"t1": 738.33,
+"text": "para ver mais fundo nas situações e, no\nfim, poderem beneficiar, prosperar"
+},
+{
+"t0": 738.38,
+"t1": 742.05,
+"text": "e fazer a diferença para quem\nquerem contribuir."
+},
+{
+"t0": 742.5,
+"t1": 746.49,
+"text": "Vamos então descer um\npouco neste documento"
+},
+{
+"t0": 746.54,
+"t1": 748.66,
+"text": "e ver o que mais aqui está."
+},
+{
+"t0": 748.71,
+"t1": 752.52,
+"text": "Quero só fazer pausa mais uma vez"
+},
+{
+"t0": 752.83,
+"t1": 756.82,
+"text": "e deixar-vos absorver isto por um momento."
+},
+{
+"t0": 756.87,
+"t1": 761.43,
+"text": "Mas também não quero que se\npreocupem em decorar tudo isto."
+},
+{
+"t0": 761.48,
+"t1": 763.46,
+"text": "É só para vos abrir o apetite."
+},
+{
+"t0": 763.51,
+"t1": 766.12,
+"text": "É só para vos apresentar este modelo"
+},
+{
+"t0": 766.18,
+"t1": 770.22,
+"text": "e para começarem a pensar\natravés deste processo,"
+},
+{
+"t0": 770.27,
+"t1": 774.62,
+"text": "porque ninguém espera que saibam e\nfaçam tudo isto de imediato."
+},
+{
+"t0": 774.67,
+"t1": 778.7,
+"text": "É só para vos ajudar a\nconhecer este processo"
+},
+{
+"t0": 778.75,
+"t1": 780.49,
+"text": "que usamos aqui na EdenRise."
+},
+{
+"t0": 780.54,
+"t1": 781.76,
+"text": "Vou agora fazer pausa"
+},
+{
+"t0": 781.76,
+"t1": 784.64,
+"text": "para absorverem tudo o que está no ecrã."
+},
+{
+"t0": 785.67,
+"t1": 786.85,
+"text": "Bem-vindos de volta."
+},
+{
+"t0": 786.87,
+"t1": 791.57,
+"text": "Mais uma vez, o objetivo era só\nler e digerir um pouco."
+},
+{
+"t0": 791.96,
+"t1": 794.86,
+"text": "Agora vou deslizar um pouco\nmais para baixo,"
+},
+{
+"t0": 794.88,
+"t1": 797.83,
+"text": "só para vos mostrar as\ncomponentes da estrutura."
+},
+{
+"t0": 797.88,
+"t1": 801.58,
+"text": "Na EdenRise, valorizamos muito os\nsistemas e a estrutura."
+},
+{
+"t0": 801.88,
+"t1": 805.34,
+"text": "É mesmo muito importante. Não por\ngostarmos de sistemas só por gostar,"
+},
+{
+"t0": 805.34,
+"t1": 808.17,
+"text": "mas porque nos libertam para\nestarmos presentes, em ligação,"
+},
+{
+"t0": 808.17,
+"t1": 810.22,
+"text": "e termos experiências com significado."
+},
+{
+"t0": 810.27,
+"t1": 812.22,
+"text": "É esse o propósito dos sistemas."
+},
+{
+"t0": 812.39,
+"t1": 818.31,
+"text": "Uso as palavras «estrutura» e «sistemas»\nindistintamente, porque ambas servem."
+},
+{
+"t0": 818.36,
+"t1": 825.1,
+"text": "Aqui estão algumas das muitas categorias\ndo que há dentro das estruturas."
+},
+{
+"t0": 825.51,
+"t1": 827.83,
+"text": "À medida que as percorrem,\ncomecem a imaginar"
+},
+{
+"t0": 827.88,
+"t1": 829.68,
+"text": "como isto se aplica à vossa função,"
+},
+{
+"t0": 829.73,
+"t1": 830.95,
+"text": "ao que fazem na EdenRise,"
+},
+{
+"t0": 831.0,
+"t1": 836.13,
+"text": "ou ao que vão fazer, se forem novos\naqui e vierem juntar-se à equipa."
+},
+{
+"t0": 836.24,
+"t1": 838.45,
+"text": "Há aqui várias coisas diferentes."
+},
+{
+"t0": 838.5,
+"t1": 842.29,
+"text": "As divisões da empresa, o\nequipamento, os sistemas,"
+},
+{
+"t0": 842.33,
+"t1": 847.94,
+"text": "o manual de operações, listas de verificação,\nmodelos e o procedimento a seguir."
+},
+{
+"t0": 848.27,
+"t1": 854.58,
+"text": "E aplica-se a tudo: do procedimento para\nlimpar uma piscina a manter um trator,"
+},
+{
+"t0": 854.79,
+"t1": 859.46,
+"text": "a tudo o que acontece dentro da EdenRise."
+},
+{
+"t0": 861.33,
+"t1": 863.68,
+"text": "Temos aqui diferentes componentes."
+},
+{
+"t0": 865.35,
+"t1": 871.24,
+"text": "É só para vos abrir o apetite enquanto\npercorremos isto; podem pausar e ler mais."
+},
+{
+"t0": 872.08,
+"t1": 875.17,
+"text": "E acho que vamos parar por aqui."
+},
+{
+"t0": 875.2,
+"t1": 877.79,
+"text": "Este documento é mais uma introdução."
+},
+{
+"t0": 877.84,
+"t1": 881.5,
+"text": "Mais uma vez, o objetivo deste\nvídeo, enquanto volto a subir,"
+},
+{
+"t0": 881.55,
+"t1": 884.62,
+"text": "é só apresentar-vos este modelo,"
+},
+{
+"t0": 884.62,
+"t1": 888.77,
+"text": "para ficarem familiarizados e terem alguma\norientação sobre o modelo principal"
+},
+{
+"t0": 888.77,
+"t1": 894.12,
+"text": "que usamos. Mais uma vez, as\nvantagens: uma comunicação unificada."
+},
+{
+"t0": 894.17,
+"t1": 896.63,
+"text": "Ajuda-vos a diagnosticar\ndiferentes situações."
+},
+{
+"t0": 896.65,
+"t1": 898.94,
+"text": "Ajuda-vos a ver os vossos pontos fortes."
+},
+{
+"t0": 898.99,
+"t1": 900.2,
+"text": "Isto tem tantas camadas."
+},
+{
+"t0": 900.2,
+"t1": 902.57,
+"text": "Para quem adora aprender, é entusiasmante."
+},
+{
+"t0": 902.62,
+"t1": 906.08,
+"text": "Há até arquétipos, se os conhecem,\nque se sobrepõem a isto."
+},
+{
+"t0": 906.1,
+"t1": 908.29,
+"text": "O visionário está mais no ambiente."
+},
+{
+"t0": 908.34,
+"t1": 913.39,
+"text": "O arquiteto está mais nos detalhes; o\ndínamo é quem faz tudo acontecer."
+},
+{
+"t0": 913.5,
+"t1": 916.88,
+"text": "E as pessoas são mais o\ncolaborador, que trabalha"
+},
+{
+"t0": 916.89,
+"t1": 920.08,
+"text": "para pôr as pessoas a falar e a\npartilhar bem a informação."
+},
+{
+"t0": 920.13,
+"t1": 922.84,
+"text": "Todos temos pontos fortes e\nfracos em cada um destes."
+},
+{
+"t0": 922.86,
+"t1": 926.36,
+"text": "O modelo CAM ajuda-nos a\ncompreendermo-nos melhor,"
+},
+{
+"t0": 926.41,
+"t1": 928.6,
+"text": "a compreender melhor a nossa equipa,"
+},
+{
+"t0": 928.7,
+"t1": 932.05,
+"text": "e, no fim, tudo isto importa porque\nassim podemos prosperar,"
+},
+{
+"t0": 932.1,
+"t1": 935.88,
+"text": "crescer e fazer a diferença a\nfazer aquilo que adoramos."
+},
+{
+"t0": 935.93,
+"t1": 940.29,
+"text": "Espero que tenham gostado desta\nintrodução ao Critical Alignment Model,"
+},
+{
+"t0": 940.34,
+"t1": 942.61,
+"text": "CAM, é esse o acrónimo,"
+},
+{
+"t0": 942.66,
+"t1": 946.2,
+"text": "também conhecido como ESIP."
+},
+{
+"t0": 946.25,
+"t1": 947.0,
+"text": "Muito obrigado."
+}
+]
+}

@@ -1,0 +1,694 @@
+{
+"language": "pt",
+"vimeoId": "1057946404",
+"module": 9,
+"title": "Above the Line: Deep Dive",
+"source": "translated into European Portuguese from the Vimeo English captions, 29 Nov 2026; not yet reviewed by a Portuguese speaker",
+"cues": [
+{
+"t0": 1.44,
+"t1": 6.9,
+"text": "Bem-vindos de volta. Espero que tenham gostado\nda animação e da visão geral que dá."
+},
+{
+"t0": 6.95,
+"t1": 11.14,
+"text": "Agora vamos aprofundar,\nanalisá-lo em conjunto"
+},
+{
+"t0": 11.19,
+"t1": 15.81,
+"text": "e explorar como se aplica na nossa\nvida pessoal e profissional."
+},
+{
+"t0": 15.9,
+"t1": 20.75,
+"text": "Como veem aqui no ecrã, temos este\nmodelo com mais detalhe."
+},
+{
+"t0": 20.8,
+"t1": 25.41,
+"text": "Está representado visualmente. Temos, de\nnovo, alguns exemplos de atletas."
+},
+{
+"t0": 25.46,
+"t1": 31.61,
+"text": "Mas isto, claro, vai aplicar-se à nossa\nprópria vida, à nossa maneira."
+},
+{
+"t0": 31.66,
+"t1": 35.46,
+"text": "Vai aplicar-se a vocês da forma que\nfizer sentido para vocês."
+},
+{
+"t0": 35.51,
+"t1": 36.78,
+"text": "Vamos explorá-lo."
+},
+{
+"t0": 36.83,
+"t1": 40.97,
+"text": "Bem, antes de explorarmos o\n«acima da linha»:"
+},
+{
+"t0": 40.97,
+"t1": 47.61,
+"text": "movemo-nos para cima ou para baixo da\nlinha, como a animação mostrou,"
+},
+{
+"t0": 47.99,
+"t1": 51.5,
+"text": "consoante a pressão das\nsituações que vivemos."
+},
+{
+"t0": 51.55,
+"t1": 54.46,
+"text": "Quando tudo é sol e tudo é fácil"
+},
+{
+"t0": 54.51,
+"t1": 59.88,
+"text": "e tudo flui, é naturalmente muito mais\nfácil ficar acima da linha."
+},
+{
+"t0": 60.19,
+"t1": 63.1,
+"text": "Mas o que conta é quando há pressão."
+},
+{
+"t0": 63.15,
+"t1": 66.6,
+"text": "Já devem ter ouvido dizer: a\npressão faz diamantes."
+},
+{
+"t0": 67.08,
+"t1": 73.01,
+"text": "Quando há pressão, a forma como\nrespondemos muda a nossa vida:"
+},
+{
+"t0": 73.27,
+"t1": 79.76,
+"text": "ou nos ajuda a crescer e a fluir,\nou a diminuir e a contrair."
+},
+{
+"t0": 79.81,
+"t1": 83.4,
+"text": "Naturalmente, todos queremos\ncrescer. Vamos então analisar."
+},
+{
+"t0": 84.19,
+"t1": 90.04,
+"text": "Quando há pressão, vão para cima da\nlinha ou caem para baixo da linha?"
+},
+{
+"t0": 90.09,
+"t1": 94.43,
+"text": "Quando vão para cima da linha,\nassumem a responsabilidade,"
+},
+{
+"t0": 94.66,
+"t1": 97.54,
+"text": "a responsabilidade pessoal\npelo que aconteceu."
+},
+{
+"t0": 97.59,
+"t1": 100.12,
+"text": "«Fiz asneira. Cometi este erro.»"
+},
+{
+"t0": 100.17,
+"t1": 106.83,
+"text": "Num cenário de trabalho: «Bati com isto,\ndeixei cair o prato, fui eu. É comigo."
+},
+{
+"t0": 106.88,
+"t1": 108.53,
+"text": "Assumo a responsabilidade.»"
+},
+{
+"t0": 108.58,
+"t1": 113.17,
+"text": "Os outros veem quem faz isso e\nrespeitam-no de imediato."
+},
+{
+"t0": 113.22,
+"t1": 116.32,
+"text": "Porquê? Porque não se esconde. É um líder."
+},
+{
+"t0": 116.66,
+"t1": 122.12,
+"text": "Quando respondem assim, estão dispostos (e\nhá ali um pequeno ícone de espelho)"
+},
+{
+"t0": 122.17,
+"t1": 126.5,
+"text": "a ser honestos convosco, a olhar para\nvocês próprios e dizer: «Sim, fui eu."
+},
+{
+"t0": 126.55,
+"t1": 130.88,
+"text": "É comigo.» Isso é tão atraente num líder!"
+},
+{
+"t0": 130.97,
+"t1": 136.16,
+"text": "As pessoas admiram isso e, mais\nimportante, podem confiar nisso."
+},
+{
+"t0": 136.99,
+"t1": 141.17,
+"text": "A seguir: quando há uma dificuldade,\nestão dispostos a agir."
+},
+{
+"t0": 141.22,
+"t1": 144.79,
+"text": "Há quem procrastine. No oposto de agir,"
+},
+{
+"t0": 144.84,
+"t1": 149.28,
+"text": "temos a pequena avestruz, com a\ncabeça na areia, a procrastinar."
+},
+{
+"t0": 149.34,
+"t1": 154.67,
+"text": "É porque sentem emoções: pode ser\nmedo, pode ser apreensão,"
+},
+{
+"t0": 154.81,
+"t1": 157.57,
+"text": "e pensam: «Hum, não sei o que fazer.»"
+},
+{
+"t0": 157.62,
+"t1": 161.13,
+"text": "Ora, podem não conseguir agir diretamente."
+},
+{
+"t0": 161.18,
+"t1": 163.69,
+"text": "Por isso podem pedir feedback."
+},
+{
+"t0": 163.74,
+"t1": 167.2,
+"text": "Como veem no ecrã, o feedback\nestá acima da linha."
+},
+{
+"t0": 167.25,
+"t1": 169.29,
+"text": "E o que é isso, na prática?"
+},
+{
+"t0": 169.34,
+"t1": 173.89,
+"text": "Pode ser pedir um conselho à vossa\nmulher ou ao vosso marido."
+},
+{
+"t0": 173.94,
+"t1": 178.0,
+"text": "Pode ser perguntar a alguém da\nvossa equipa o que fazer."
+},
+{
+"t0": 178.0,
+"t1": 183.88,
+"text": "Se se sentirem bloqueados ou\npresos, peçam feedback."
+},
+{
+"t0": 184.37,
+"t1": 185.83,
+"text": "É importantíssimo."
+},
+{
+"t0": 185.88,
+"t1": 191.69,
+"text": "Podem perguntar à IA, a pessoas que vos\nconhecem, fazer uma pesquisa no Google..."
+},
+{
+"t0": 191.69,
+"t1": 198.63,
+"text": "Seja como for, procuram formas de avançar,\nde agir, de encontrar soluções."
+},
+{
+"t0": 198.68,
+"t1": 202.94,
+"text": "Também ali temos, com a pequena\nlâmpada branca: encontrar soluções."
+},
+{
+"t0": 203.4,
+"t1": 206.5,
+"text": "E exploram diferentes escolhas."
+},
+{
+"t0": 206.63,
+"t1": 211.74,
+"text": "Sentem que têm opções. Não é só\ndesta maneira; há opções."
+},
+{
+"t0": 211.74,
+"t1": 214.1,
+"text": "Há formas de resolver este problema."
+},
+{
+"t0": 214.16,
+"t1": 218.58,
+"text": "«Vou, mais uma vez, pedir\nfeedback. Vou encontrar soluções."
+},
+{
+"t0": 218.63,
+"t1": 220.54,
+"text": "Assumo a responsabilidade.»"
+},
+{
+"t0": 221.28,
+"t1": 224.63,
+"text": "E estão a responder em vez de reagir."
+},
+{
+"t0": 225.0,
+"t1": 227.11,
+"text": "Há aí uma grande diferença."
+},
+{
+"t0": 227.16,
+"t1": 231.15,
+"text": "Vamos abaixo da linha ver algumas das\ncoisas típicas que fazemos."
+},
+{
+"t0": 231.2,
+"t1": 236.6,
+"text": "Muitas vezes, quando sentimos\npressão interna, não é agradável."
+},
+{
+"t0": 236.65,
+"t1": 243.07,
+"text": "Por isso queremos libertar essa\npressão, livrar-nos dela cá dentro."
+},
+{
+"t0": 243.25,
+"t1": 245.64,
+"text": "E então culpamos os outros."
+},
+{
+"t0": 245.69,
+"t1": 248.86,
+"text": "É uma forma fácil e barata:\n«A culpa foi tua."
+},
+{
+"t0": 249.01,
+"t1": 252.36,
+"text": "Não fui eu.» Afastamos a pressão de nós."
+},
+{
+"t0": 252.41,
+"t1": 257.42,
+"text": "Isso não faz de nós líderes.\nFaz de nós vítimas."
+},
+{
+"t0": 257.49,
+"t1": 262.52,
+"text": "A vítima diz: «Ele fez-me isto, eles fizeram\naquilo, a culpa é de todos os outros.»"
+},
+{
+"t0": 262.57,
+"t1": 268.57,
+"text": "Culpar, dar desculpas, ser vítima: costumam\nandar juntos. E julgamos os outros:"
+},
+{
+"t0": 268.62,
+"t1": 271.02,
+"text": "«Não estão a fazer bem o seu papel.»"
+},
+{
+"t0": 271.02,
+"t1": 274.92,
+"text": "Há um momento para fazer um\njuízo e para dar feedback,"
+},
+{
+"t0": 274.97,
+"t1": 278.35,
+"text": "mas com que espírito o fazem?"
+},
+{
+"t0": 279.18,
+"t1": 284.67,
+"text": "Depois, claro, por baixo destes\nsentimentos há muitas vezes medo."
+},
+{
+"t0": 285.06,
+"t1": 288.03,
+"text": "E, mais uma vez, é natural\nsentir estas coisas."
+},
+{
+"t0": 288.08,
+"t1": 294.48,
+"text": "Não estamos a dizer que não devem\nsentir medo ou tensão emocional."
+},
+{
+"t0": 294.53,
+"t1": 301.49,
+"text": "Por isso, no meio, temos as palavras\n«deixar ir» e «aceitação»."
+},
+{
+"t0": 301.54,
+"t1": 306.15,
+"text": "Não julgam o que estão a sentir\nnem o que estão a viver,"
+},
+{
+"t0": 306.15,
+"t1": 310.64,
+"text": "porque o que sentem é o que sentem,\ncerto? Não podem mudar isso."
+},
+{
+"t0": 311.18,
+"t1": 315.56,
+"text": "É aqui que entra a minha pesquisa com\nmuitos atletas campeões do mundo:"
+},
+{
+"t0": 315.56,
+"t1": 321.7,
+"text": "hoje, eles simplesmente aceitam o que\nsentem, deixam ir e seguem em frente."
+},
+{
+"t0": 321.75,
+"t1": 325.34,
+"text": "Quando fazem isso, não lutam\ncontra vocês próprios."
+},
+{
+"t0": 325.39,
+"t1": 327.88,
+"text": "Não lutam contra essas emoções difíceis."
+},
+{
+"t0": 327.93,
+"t1": 334.07,
+"text": "É por isso que as pessoas caem abaixo da\nlinha: não se livram dessas sensações más"
+},
+{
+"t0": 334.12,
+"t1": 336.34,
+"text": "e estão desesperadas por se livrar delas."
+},
+{
+"t0": 336.39,
+"t1": 341.01,
+"text": "Então culpam, dão desculpas, julgam os\noutros, sentem-se sem esperança,"
+},
+{
+"t0": 341.06,
+"t1": 345.58,
+"text": "procrastinam, só veem os problemas e\npodem até sentir vergonha."
+},
+{
+"t0": 345.63,
+"t1": 350.45,
+"text": "Todas estas emoções puxam-vos para baixo\nda linha. Bloqueiam o progresso,"
+},
+{
+"t0": 350.49,
+"t1": 355.26,
+"text": "na vossa vida pessoal e também na\nvossa vida profissional."
+},
+{
+"t0": 355.31,
+"t1": 360.26,
+"text": "Por isso, naturalmente, queremos estar\nacima da linha o mais possível."
+},
+{
+"t0": 360.31,
+"t1": 362.6,
+"text": "Este modelo dá-nos essa consciência."
+},
+{
+"t0": 363.62,
+"t1": 367.17,
+"text": "Compreendam que toda a gente\ncai abaixo da linha."
+},
+{
+"t0": 367.19,
+"t1": 371.97,
+"text": "Às vezes. É normal, somos\nhumanos. Mas não ficamos lá."
+},
+{
+"t0": 372.02,
+"t1": 376.77,
+"text": "Tomamos consciência: «Meu Deus, estou a\nculpar, a dar desculpas, a julgar."
+},
+{
+"t0": 376.82,
+"t1": 380.85,
+"text": "Estou a procrastinar. Ok, o que faço?»"
+},
+{
+"t0": 380.85,
+"t1": 382.9,
+"text": "Porque podemos ficar presos lá."
+},
+{
+"t0": 382.95,
+"t1": 388.41,
+"text": "Este modelo fantástico ajuda-nos a tomar\nconsciência: «Ah, abaixo da linha.»"
+},
+{
+"t0": 388.46,
+"t1": 392.57,
+"text": "No caso do Jabbar Raj, o\nprofessor do Nepal,"
+},
+{
+"t0": 392.62,
+"t1": 396.92,
+"text": "imaginem: um terramoto\ndestrói a vossa aldeia."
+},
+{
+"t0": 397.31,
+"t1": 400.0,
+"text": "Conseguem imaginar o que se passa ali?"
+},
+{
+"t0": 400.26,
+"t1": 402.65,
+"text": "Ele disse-me que a mulher\nestava abaixo da linha."
+},
+{
+"t0": 402.7,
+"t1": 406.98,
+"text": "Podemos ter compaixão e compreender:\nprovavelmente sentia-se uma vítima."
+},
+{
+"t0": 407.03,
+"t1": 412.94,
+"text": "Aconteceu uma coisa terrível. Talvez culpasse o\ngoverno por não ajudar o suficiente,"
+},
+{
+"t0": 412.99,
+"t1": 419.7,
+"text": "talvez culpasse o Jabbar Raj, ou Deus,\nquem sabe. Com medo, sem esperança,"
+},
+{
+"t0": 419.75,
+"t1": 423.44,
+"text": "nervosa, presa e paralisada nesse estado,"
+},
+{
+"t0": 423.46,
+"t1": 427.64,
+"text": "abaixo da linha. O Jabbar Raj conhecia\neste modelo e, segundo me disse,"
+},
+{
+"t0": 427.64,
+"t1": 433.82,
+"text": "sabia que não podia ficar nessas\nemoções, porque seria terrível."
+},
+{
+"t0": 433.87,
+"t1": 437.45,
+"text": "Por isso foi à procura de soluções,\nassumiu a responsabilidade,"
+},
+{
+"t0": 437.5,
+"t1": 440.18,
+"text": "foi o herói da sua família"
+},
+{
+"t0": 440.23,
+"t1": 447.02,
+"text": "e da sua aldeia: respondeu,\nprocurou soluções, agiu."
+},
+{
+"t0": 447.56,
+"t1": 450.62,
+"text": "E ultrapassou aquilo. Quando lá voltei,"
+},
+{
+"t0": 450.62,
+"t1": 456.39,
+"text": "estavam a construir-lhes uma casa nova e o\nfinanciamento acabou por ser libertado."
+},
+{
+"t0": 456.44,
+"t1": 460.95,
+"text": "Mas, durante aquele período de\nincerteza, ele escolheu."
+},
+{
+"t0": 461.0,
+"t1": 468.7,
+"text": "E é uma escolha (também temos «escolha» acima\nda linha): agir, estar acima da linha."
+},
+{
+"t0": 468.75,
+"t1": 471.83,
+"text": "E conseguir fazer isso dá-\nvos poder pessoal."
+},
+{
+"t0": 471.88,
+"t1": 477.71,
+"text": "Agora imaginem como isto se manifesta na\nvossa vida pessoal e profissional."
+},
+{
+"t0": 477.76,
+"t1": 482.31,
+"text": "Imaginem a diferença entre estar\ncom pessoas, na equipa"
+},
+{
+"t0": 482.36,
+"t1": 487.02,
+"text": "ou à vossa volta, sempre abaixo da linha, e\ncom as que escolhem estar acima."
+},
+{
+"t0": 487.31,
+"t1": 491.93,
+"text": "O contraste é simplesmente enorme."
+},
+{
+"t0": 492.0,
+"t1": 497.98,
+"text": "Lembrem-se: não se trata de aprender este\nmodelo e depois se julgarem a vocês:"
+},
+{
+"t0": 497.98,
+"t1": 499.75,
+"text": "«Tenho de estar sempre acima.»"
+},
+{
+"t0": 499.8,
+"t1": 502.55,
+"text": "Sim, é ótimo, e claro que o queremos,"
+},
+{
+"t0": 502.6,
+"t1": 506.19,
+"text": "mas reparem apenas quando descem:\n«Ah, é isto que estou a fazer."
+},
+{
+"t0": 506.24,
+"t1": 509.62,
+"text": "Vou voltar para cima da linha.» E\nsejam gentis convosco."
+},
+{
+"t0": 509.62,
+"t1": 515.77,
+"text": "É por isso que, no meio deste modelo, e foi\nalgo que desenvolvi quando o aprendi,"
+},
+{
+"t0": 515.77,
+"t1": 522.22,
+"text": "acrescentei esta parte que não existia: a\naceitação e o deixar ir são essenciais."
+},
+{
+"t0": 522.27,
+"t1": 528.98,
+"text": "Aceitam: «Acabei de cair. Acabei de\nculpar alguém. Meu Deus, fiz isto."
+},
+{
+"t0": 529.68,
+"t1": 531.32,
+"text": "Pronto, está feito."
+},
+{
+"t0": 531.37,
+"t1": 535.97,
+"text": "Agora assumo a responsabilidade.\nAgora vou agir.»"
+},
+{
+"t0": 536.02,
+"t1": 538.64,
+"text": "E onde temos ali a palavra «sentido»,"
+},
+{
+"t0": 538.99,
+"t1": 545.62,
+"text": "trata-se de encontrar propósito e\nsentido nas dificuldades."
+},
+{
+"t0": 546.13,
+"t1": 548.67,
+"text": "E isso é uma escolha."
+},
+{
+"t0": 548.8,
+"t1": 554.99,
+"text": "Um exemplo extremo: estudei sobreviventes de\ncampos de concentração como Auschwitz."
+},
+{
+"t0": 555.04,
+"t1": 559.23,
+"text": "Há um livro fantástico, «O Homem em Busca\nde um Sentido», de Viktor Frankl."
+},
+{
+"t0": 559.28,
+"t1": 564.27,
+"text": "Ele fala da importância do que\nhá entre o estímulo,"
+},
+{
+"t0": 564.46,
+"t1": 567.99,
+"text": "ou seja, quando algo acontece,\ne a nossa resposta."
+},
+{
+"t0": 568.34,
+"t1": 575.63,
+"text": "Entre isso e a resposta há um espaço que\npodemos encher de propósito e sentido."
+},
+{
+"t0": 576.98,
+"t1": 580.8,
+"text": "E esta é uma qualidade muito\natraente de cultivar."
+},
+{
+"t0": 581.29,
+"t1": 586.24,
+"text": "E é o que ele acredita que mais\no ajudou a sobreviver"
+},
+{
+"t0": 586.29,
+"t1": 589.35,
+"text": "a uma das provas mais duras\npara um ser humano."
+},
+{
+"t0": 589.65,
+"t1": 591.68,
+"text": "E isso é encontrar sentido."
+},
+{
+"t0": 592.4,
+"t1": 595.35,
+"text": "No fim, quando fazem tudo isto e\nestão mais acima da linha,"
+},
+{
+"t0": 595.37,
+"t1": 601.56,
+"text": "vão ter resultados na vossa vida pessoal\ne, obviamente, na profissional."
+},
+{
+"t0": 601.61,
+"t1": 604.13,
+"text": "É este o modelo Acima da\nLinha, Abaixo da Linha."
+},
+{
+"t0": 604.18,
+"t1": 608.3,
+"text": "Espero que tenham gostado e fico à espera\nde vos ver nas próximas secções."
+}
+]
+}
