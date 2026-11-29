@@ -5016,8 +5016,8 @@ function render() {
   try { updateXpChip(); } catch (e) {}
   /* round 6 "too much blinking": a redraw of the SAME page (a tab, a filter, a toggle) is instant —
      no cross-fade, no entrance animations, no jump to the top. Only a real page change fades. */
-  _samePage = (location.hash || '#/home') === _lastPage;
-  _lastPage = location.hash || '#/home';
+  _samePage = pageHash() === _lastPage;
+  _lastPage = pageHash();
   if (_samePage) { document.body.classList.add('rerender'); renderNow(); setTimeout(() => document.body.classList.remove('rerender'), 450); return; }
   /* One line of cross-route continuity. renderNow() is fully synchronous, so
      the transition captures a clean before/after with no extra bookkeeping. */
@@ -5033,7 +5033,7 @@ function render() {
   renderNow();
 }
 function renderNow() {
-  const hash = location.hash || '#/home';
+  const hash = pageHash();
   const [, route, param] = hash.split('/');
   if ((route === 'analytics' || route === 'admin') && !isAdmin()) {
     /* was: location.hash = '#/home' — a silent bounce. Someone sent a link to
@@ -5277,8 +5277,16 @@ function handlePlayLink() {
   const [, cid, mod, sec] = m;
   closeOverlays();
   ledgerAppend('moment_open', { courseId: cid, mod: +mod, t: sec ? +sec : 0, via: 'link' });
-  location.hash = '#/course/' + cid;
-  setTimeout(() => openPlayer(cid, +mod, sec ? +sec : undefined), 350);
+  /* 30 Nov 2026: the page under the player is the lesson's own module (it was the old catalogue course), and it
+     REPLACES the link in history, so Back closes the lesson onto that module. openPlayer then puts the lesson's
+     address back in the bar, so the link can be copied again from there. */
+  setTimeout(() => {
+    const lm = window.CUR && CUR.moduleOfLesson ? CUR.moduleOfLesson(cid, +mod) : null;
+    const under = lm ? '#/module/' + lm.id : '#/course/' + cid;
+    try { history.replaceState(null, '', under); } catch (e) { location.hash = under; }
+    render();
+    openPlayer(cid, +mod, sec ? +sec : undefined);
+  }, 350);
   return true;
 }
 /* ===== LINKS INTO THE LIBRARY ==============================================
@@ -5669,6 +5677,10 @@ function resetStages() {
    most common way a phone user leaves a lesson. ESC and ✕ consume the sentinel
    so the history stack never drifts. */
 let _playerPushed = false, _popClosing = false;
+/* the page to draw: while a lesson's link is in the bar, the page it was opened from (var + function: render() may
+   run before this line is reached) */
+var _underHash = null;
+function pageHash() { const h = location.hash || '#/home'; return /^#\/play\//.test(h) ? (_underHash || '#/home') : h; }
 window.addEventListener('popstate', () => {
   if (_popClosing) return;
   if (typeof playerEl !== 'undefined' && playerEl.classList.contains('open')) { _playerPushed = false; closePlayer(true); }
@@ -5683,9 +5695,14 @@ function openPlayer(courseId, mod, startAt) {
   if (!c) return;
   const explicitStart = typeof startAt === 'number' && !isNaN(startAt);
   _seekTo = (explicitStart && startAt > 2) ? startAt : null;
-  try { history.pushState({ overlay: 'player' }, ''); _playerPushed = true; } catch (e) {}
   if (mod == null) mod = (prog(courseId) && !isDone(courseId)) ? (prog(courseId).mod || 0) : 0;
   mod = Math.min(mod, c.modules.length - 1);
+  /* 30 Nov 2026 (Sajid): while a lesson plays, the address bar holds the lesson's own link (#/play/<item>/<n>), so
+     copying it and sending it opens that lesson. The page underneath keeps rendering from _underHash. A lesson
+     opened from inside the player (next, a pill) replaces the entry instead of stacking one per lesson. */
+  { const addr = `#/play/${courseId}/${mod}`, open = playerEl.classList.contains('open') && _playerPushed;
+    if (!/^#\/play\//.test(location.hash)) _underHash = location.hash || '#/home';
+    try { if (open) history.replaceState({ overlay: 'player' }, '', addr); else { history.pushState({ overlay: 'player' }, '', addr); _playerPushed = true; } } catch (e) {} }
   /* a chapter at 0:00 is an explicit start: do not resume from the saved position */
   { const pp = prog(courseId); if (_seekTo == null && !explicitStart && pp && pp.pos && pp.pos.mod === mod && pp.pos.t > 8) _seekTo = Math.max(0, pp.pos.t - 3); }
   const media = modMedia(c, mod);
@@ -5901,7 +5918,9 @@ function courseOwnQuiz(c) {
 function armSubs(c, mod) {
   const lang = _lang(), media = c.moduleMedia && c.moduleMedia[mod], pl = vimeoPlayer;
   if (!pl || !media || modCut(c, mod)) return;
-  fetch(`media/subtitles/${c.id}/m${mod}.${lang}.json`).then(r => r.ok ? r.json() : null).then(j => {
+  /* media/subtitles/index.json lists which files exist, so no reader ever asks for one that does not */
+  armSubs._idx = armSubs._idx || fetch('media/subtitles/index.json').then(r => r.ok ? r.json() : {}).catch(() => ({}));
+  armSubs._idx.then(ix => (ix[lang] || []).includes(c.id + ':' + mod) ? fetch(`media/subtitles/${c.id}/m${mod}.${lang}.json`).then(r => r.ok ? r.json() : null) : null).then(j => {
     if (!j || !Array.isArray(j.cues) || String(j.vimeoId) !== String(media.id)) return;
     if (pl !== vimeoPlayer || !playing || playing.courseId !== c.id || playing.mod !== mod) return;
     const el = document.createElement('div'); el.className = 'sub-ov'; vimeoWrap.appendChild(el);
