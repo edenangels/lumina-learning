@@ -92,10 +92,14 @@ const CATALOG = [
        uploaded 12 Oct), was never wired. It is APPENDED as lesson 10 (index 9) so every existing record
        keeps its index; the course layer (CURRICULUM) puts it next to "Master your reactions". No PT
        recording of it exists yet. */
+    /* 2 Dec 2026 (Sajid): John's introduction to The Growth Journey (the v2 script, 1:31), Vimeo "2nd Course"
+       1251987367. APPENDED as index 10 for the same reason; CURRICULUM plays it first. No PT recording:
+       Portuguese readers get it in English with the academy's own Portuguese subtitles
+       (media/subtitles/growth-journey/m10.pt.json). */
     modules: ['Ultimate Purpose', 'Goal Setting', 'Kaizen', 'Winning Beliefs', 'Six Core Human Needs · Master Your Reactions',
       'Goal Setting: the Animation', 'Your 90-Day Goals', 'Your Top 5 Goals', 'Goal Setting: Summary',
-      'Six Core Human Needs · Know Your Drive'],
-    moduleDurations: [6, 6, 7, 6, 5, 3, 10, 10, 2, 5],   /* real Vimeo lengths: 5:41 6:17 6:32 5:33 5:03 · 3:20 9:35 9:31 1:34 · 4:46 */
+      'Six Core Human Needs · Know Your Drive', 'The Growth Journey · Introduction'],
+    moduleDurations: [6, 6, 7, 6, 5, 3, 10, 10, 2, 5, 2],   /* real Vimeo lengths: 5:41 6:17 6:32 5:33 5:03 · 3:20 9:35 9:31 1:34 · 4:46 · 1:31 */
     moduleMedia: [
       { type: 'vimeo', id: '1217934850', h: 'dca2bb30cf' },   /* 1. Ultimate purpose */
       { type: 'vimeo', id: '1220781804', h: '16c7dabe91' },   /* 2. Goal Setting */
@@ -106,7 +110,8 @@ const CATALOG = [
       { type: 'vimeo', id: '1058013161', h: '9ec326fc49' },   /* 7. 90-Day Goals (ex Alignment 4.2) */
       { type: 'vimeo', id: '1058013794', h: '148790e3a6' },   /* 8. Top 5 Goals (ex Alignment 4.3) */
       { type: 'vimeo', id: '1058014738', h: 'd33926d00a' },   /* 9. Goal Summary (ex Alignment 4.4) */
-      { type: 'vimeo', id: '1235095974', h: '2d9460d79b' }    /* 10. Six Core human needs — Know your drive (Vimeo "7.") */
+      { type: 'vimeo', id: '1235095974', h: '2d9460d79b' },   /* 10. Six Core human needs — Know your drive (Vimeo "7.") */
+      { type: 'vimeo', id: '1251987367', h: '8099a2c19c' }    /* 11. The Growth Journey — Introduction (John, 2 Dec 2026) */
     ],
     moduleDurations_pt: [7, 7, 6, 6, 6],   /* real: 6:59 6:43 6:06 6:26 5:55 */
     moduleMedia_pt: [
@@ -443,7 +448,10 @@ const TAKEAWAYS = {
       null, null, null, null,
       ['The six needs come to work with you. The more you understand what drives you, the more choice you have in how you respond.',
        'No need is good or bad: certainty can make you prepared or resistant to change, significance can lead to excellence or to ego.',
-       'Ask which two needs drive you most, and how to meet them in a way that also helps the team.']
+       'Ask which two needs drive you most, and how to meet them in a way that also helps the team.'],
+      ['This journey is less about what you do, and more about who you are while you do it: why you react as you do, what moves you, what you believe.',
+       'Like a young tree, real growth starts underground: the roots go down long before the branches go up.',
+       'If something feels uncomfortable, stay curious. Take one thing at a time, try it, and notice what shifts.']
     ],
     pt: [
       ['O trabalho não te dá propósito — és tu que o trazes. O sentido, a intenção e a energia chegam contigo.',
@@ -465,7 +473,10 @@ const TAKEAWAYS = {
       null, null, null, null,
       ['As seis necessidades vêm consigo para o trabalho. Quanto melhor percebe o que o move, mais escolha tem na forma como responde.',
        'Nenhuma necessidade é boa ou má: a certeza pode torná-lo preparado ou resistente à mudança, o significado pode levar à excelência ou ao ego.',
-       'Pergunte quais são as duas necessidades que mais o movem, e como satisfazê-las de uma forma que também ajude a equipa.']
+       'Pergunte quais são as duas necessidades que mais o movem, e como satisfazê-las de uma forma que também ajude a equipa.'],
+      ['Esta jornada é menos sobre o que faz, e mais sobre quem é enquanto o faz: porque reage como reage, o que o move, aquilo em que acredita.',
+       'Como numa árvore jovem, o verdadeiro crescimento começa debaixo da terra: as raízes descem muito antes de os ramos subirem.',
+       'Se alguma coisa for desconfortável, mantenha a curiosidade. Uma coisa de cada vez: experimente e repare no que muda.']
     ]
   },
   'trust-journey': {
@@ -550,7 +561,7 @@ const COURSE_PT = {
     'Para Além do Medo · Introdução', 'Para Além do Medo · Animação', 'Para Além do Medo · Desmontar e Sintetizar',
     'Corpo, Alma e Espírito · Introdução', 'Corpo, Alma e Espírito · Análise Profunda'
   ] },
-  'growth-journey': { title:'Propósito Último', desc:'A segunda jornada da Equipa da Terra — do propósito à prática diária. Porque se levanta, os objetivos que daí decorrem, a disciplina das pequenas melhorias, as crenças que o sustentam e as seis necessidades por trás de cada reação.', hook:'Saiba porque se levanta — e defina objetivos que ficam.', hookSub:'Propósito, objetivos a 90 dias, kaizen e as crenças que o sustentam numa época difícil.', modules:['Propósito Último', 'Definição de Objetivos', 'Kaizen', 'Crenças Vencedoras', 'As Seis Necessidades Humanas · Domine a Sua Reação', 'Definição de Objetivos: Animação', 'Os Seus Objetivos a 90 Dias', 'Os Seus 5 Principais Objetivos', 'Definição de Objetivos: Síntese', 'As Seis Necessidades Humanas · Conheça o Que o Move'] },
+  'growth-journey': { title:'Propósito Último', desc:'A segunda jornada da Equipa da Terra — do propósito à prática diária. Porque se levanta, os objetivos que daí decorrem, a disciplina das pequenas melhorias, as crenças que o sustentam e as seis necessidades por trás de cada reação.', hook:'Saiba porque se levanta — e defina objetivos que ficam.', hookSub:'Propósito, objetivos a 90 dias, kaizen e as crenças que o sustentam numa época difícil.', modules:['Propósito Último', 'Definição de Objetivos', 'Kaizen', 'Crenças Vencedoras', 'As Seis Necessidades Humanas · Domine a Sua Reação', 'Definição de Objetivos: Animação', 'Os Seus Objetivos a 90 Dias', 'Os Seus 5 Principais Objetivos', 'Definição de Objetivos: Síntese', 'As Seis Necessidades Humanas · Conheça o Que o Move', 'A Jornada de Crescimento · Introdução'] },
   'trust-journey': { title:'Confiança e Responsabilidade', desc:'A terceira jornada é sobre aquilo com que os outros podem contar da sua parte. Vai perceber porque é que a confiança torna tudo mais rápido e mais barato, praticar os seis comportamentos que a constroem, aprender o que cumprir a sua palavra faz pelas pessoas que dependem dela (e como assumir quando não consegue), e passar de amplificar ou comunicar problemas a ser dono da solução.', hook:'Seja a pessoa com quem a equipa pode contar quando as coisas ficam difíceis.', hookSub:'Confiança, promessas cumpridas e ser dono da solução: três hábitos que tornam o trabalho mais rápido e mais leve.', modules:['A Velocidade da Confiança', 'Promessas Cumpridas', 'Os Três Níveis de Resolução de Problemas'] },
   'land-team-journey': { title:'Acima da Linha', desc:'A jornada de crescimento da Equipa da Terra — a mentalidade e os hábitos que moldam como trabalhamos a terra, e uns aos outros. Começa com uma pergunta que muda a forma como aparecemos.', modules:['Acima da Linha, Abaixo da Linha','Não Há Fracasso, Só Feedback','Responsabilidade Total','Comunicação — Esclareça','Benchmark de Excelência','Atenção ao Detalhe','Seja Aprendiz','A Ciência da Gratidão','Acima da Linha: Pensamento Simples e Poderoso','Acima da Linha: Análise Profunda','Acima da Linha: Síntese','Sem Fracasso: a Animação','Sem Fracasso: Síntese'], hook:'Escolha como aparece — mesmo nos dias difíceis.', hookSub:'Oito hábitos de mentalidade que fazem de si alguém em quem a equipa pode confiar.' },
   'land-literacy': { title:'Ler a Terra', desc:'Antes de mudar uma paisagem, aprenda a lê-la. Declive, água, solo, sol e sucessão — a literacia com que começa todo o ato de zeladoria.', modules:['Ficar quieto: como observar','Ler o declive e a água','O solo ao toque e à vista','Sol, sombra e exposição','Sucessão e o que a terra quer','Mapear o seu terreno'] },
@@ -935,12 +946,13 @@ const CURRICULUM = {
           title: 'The Growth Journey', outcome: 'Find your purpose, understand what drives you and move beyond fear.',
           poster: 'media/covers/growth-module.webp', heroArt: 'media/covers/growth-journey-hero.webp',
           /* order from the lesson review, 27 Nov 2026 */
-          lessons: ['growth-journey:0',                                      /* 1  Ultimate Purpose */
-            'growth-journey:3',                                              /* 2  Winning Beliefs */
-            'growth-journey:4', 'growth-journey:9',                          /* 3-4  Six Core Human Needs · Master Your Reactions, Know Your Drive */
-            'growth-journey:2',                                              /* 5  Kaizen */
-            'alignment-journey:2', 'alignment-journey:3', 'alignment-journey:4',   /* 6-8  Beyond Fear · Intro, Animation, Unpack & Summary */
-            'alignment-journey:5', 'alignment-journey:6'],                   /* 9-10 Body, Soul & Spirit · Intro, Deep Dive */
+          lessons: ['growth-journey:10',                                     /* 1  Introduction (John, 2 Dec 2026) */
+            'growth-journey:0',                                              /* 2  Ultimate Purpose */
+            'growth-journey:3',                                              /* 3  Winning Beliefs */
+            'growth-journey:4', 'growth-journey:9',                          /* 4-5  Six Core Human Needs · Master Your Reactions, Know Your Drive */
+            'growth-journey:2',                                              /* 6  Kaizen */
+            'alignment-journey:2', 'alignment-journey:3', 'alignment-journey:4',   /* 7-9  Beyond Fear · Intro, Animation, Unpack & Summary */
+            'alignment-journey:5', 'alignment-journey:6'],                   /* 10-11 Body, Soul & Spirit · Intro, Deep Dive */
           pt: { title: 'A Jornada de Crescimento', outcome: 'Encontrar o seu propósito, perceber o que o move e ir para além do medo.' } }
       ],
       pt: {
@@ -1091,6 +1103,7 @@ const LESSON_THUMBS = {
    "growth-journey:7": "https://i.vimeocdn.com/video/1984085182-1d205990436e08d0484b1347967d01f0bdf04f13fa813dcb5cf996304ca2abac-d",
    "growth-journey:8": "https://i.vimeocdn.com/video/1984086715-28f34b55f3d0e858d8aca4955735a79088e7b992f278b12fa4da895e525f56e1-d",
    "growth-journey:9": "media/lessons/growth-journey-9.webp",   /* a captured frame: its Vimeo thumbnail is a black opening frame */
+   "growth-journey:10": "media/lessons/growth-journey-10.webp",   /* a captured frame from the Introduction */
    "fire-truck-training:0": "https://i.vimeocdn.com/video/2176861106-1fde4ba0c52ba0a751fcf926b97133d90766f336dc52c4faa9bce3af0d587b25-d",
    "fire-truck-training:1": "https://i.vimeocdn.com/video/2177246862-730f96ded5dc362d3c321fa57110bc94e6305a9576fd43b262a280ad4e346dff-d",
    "fire-truck-training:2": "https://i.vimeocdn.com/video/2177254651-af01677a9510548ccc7ae566859eaf1ad30147541b28e40b904bc0d8715d81ce-d",

@@ -1639,6 +1639,128 @@
     "generatedAt": 1795716215234,
     "verified": true
    }
+  ],
+  "10": [
+   {
+    "a": 1,
+    "en": {
+     "q": "According to John, what is this part of the journey mostly about?",
+     "opts": [
+      "Learning new skills for your job",
+      "Who you are while you do what you do",
+      "Setting goals for the next year",
+      "Rules for working with your team"
+     ],
+     "why": "It is less about what you do, and more about who you are while you are doing it."
+    },
+    "pt": {
+     "q": "Segundo o John, sobre o que é sobretudo esta parte da jornada?",
+     "opts": [
+      "Aprender novas competências para o trabalho",
+      "Quem é enquanto faz o que faz",
+      "Definir objetivos para o próximo ano",
+      "Regras para trabalhar com a equipa"
+     ],
+     "why": "É menos sobre o que fazem, e mais sobre quem são enquanto o fazem."
+    },
+    "t0": 18,
+    "type": "recall",
+    "gen": true,
+    "model": "claude-opus-5-5",
+    "src": "whisper-large-v3 + script",
+    "generatedAt": 1796208293336,
+    "verified": true
+   },
+   {
+    "a": 2,
+    "en": {
+     "q": "What does John's tree picture say about real growth?",
+     "opts": [
+      "It shows quickly, in the branches",
+      "It depends mostly on the weather",
+      "It starts underground, on the inside, before anything shows",
+      "It only happens when someone helps you"
+     ],
+     "why": "Most of a young tree's growth happens under the ground: the roots go down before the branches go up. The real growth starts on the inside."
+    },
+    "pt": {
+     "q": "O que nos diz a imagem da árvore sobre o verdadeiro crescimento?",
+     "opts": [
+      "Vê-se depressa, nos ramos",
+      "Depende sobretudo do tempo",
+      "Começa debaixo da terra, por dentro, antes de se ver",
+      "Só acontece quando alguém ajuda"
+     ],
+     "why": "A maior parte do crescimento de uma árvore jovem acontece debaixo da terra: as raízes descem antes de os ramos subirem. O verdadeiro crescimento começa por dentro."
+    },
+    "t0": 34,
+    "type": "recall",
+    "gen": true,
+    "model": "claude-opus-5-5",
+    "src": "whisper-large-v3 + script",
+    "generatedAt": 1796208293336,
+    "verified": true
+   },
+   {
+    "a": 0,
+    "en": {
+     "q": "A lesson in this journey makes you feel uncomfortable. What does John suggest?",
+     "opts": [
+      "Stay curious: it is often a sign you are touching something that matters",
+      "Skip it and come back when you feel ready",
+      "Treat it as proof the lesson is not for you",
+      "Keep the feeling to yourself and push through quickly"
+     ],
+     "why": "Some of it might feel uncomfortable. That is usually a sign you are touching something that matters, so stay curious, be honest and kind with yourself."
+    },
+    "pt": {
+     "q": "Uma lição desta jornada deixa-o desconfortável. O que sugere o John?",
+     "opts": [
+      "Manter a curiosidade: muitas vezes é sinal de que está a tocar em algo que importa",
+      "Saltá-la e voltar quando se sentir pronto",
+      "Vê-la como prova de que a lição não é para si",
+      "Guardar o que sente e avançar depressa"
+     ],
+     "why": "Algumas coisas podem ser desconfortáveis. Normalmente é sinal de que está a tocar em algo que importa: mantenha a curiosidade, seja honesto e gentil consigo."
+    },
+    "t0": 48,
+    "type": "scenario",
+    "gen": true,
+    "model": "claude-opus-5-5",
+    "src": "whisper-large-v3 + script",
+    "generatedAt": 1796208293336,
+    "verified": true
+   },
+   {
+    "a": 3,
+    "en": {
+     "q": "How does John suggest you use what you learn here?",
+     "opts": [
+      "Change everything at once while you are motivated",
+      "Wait until you have finished every lesson",
+      "Only apply it at work, not at home",
+      "Take one thing at a time, try it and notice what shifts"
+     ],
+     "why": "You do not have to change everything. Take one thing at a time, try it, and notice what shifts at work, at home and in how you see people."
+    },
+    "pt": {
+     "q": "Como sugere o John que use o que aprende aqui?",
+     "opts": [
+      "Mudar tudo de uma vez enquanto está motivado",
+      "Esperar até ter terminado todas as lições",
+      "Aplicar só no trabalho, não em casa",
+      "Uma coisa de cada vez: experimentar e reparar no que muda"
+     ],
+     "why": "Não tem de mudar tudo. Uma coisa de cada vez: experimente e repare no que muda no trabalho, em casa e na forma como vê as pessoas."
+    },
+    "t0": 60,
+    "type": "application",
+    "gen": true,
+    "model": "claude-opus-5-5",
+    "src": "whisper-large-v3 + script",
+    "generatedAt": 1796208293336,
+    "verified": true
+   }
   ]
  }
 }

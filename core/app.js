@@ -5736,8 +5736,13 @@ function openPlayer(courseId, mod, startAt) {
   } else if (media && media.type === 'vimeo') {
     videoEl.style.display = 'none';
     vimeoWrap.classList.add('on');
-    vimeoWrap.innerHTML = `<iframe src="https://player.vimeo.com/video/${media.id}?${media.h ? 'h=' + media.h + '&' : ''}title=0&byline=0&portrait=0&badge=0&autoplay=${_openPaused ? 0 : 1}&autopause=0&dnt=1&player_id=0&app_id=58479" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="${cmods(c)[mod]}"></iframe>`;
+    /* Portuguese readers get the academy's own subtitles (armSubs). Vimeo's full screen would hide them and
+       Vimeo draws its own captions in a black box nobody can restyle (Sajid, 2 Dec 2026), so for them the
+       iframe may not go full screen: the academy's button puts the whole player, subtitles included, full screen. */
+    const ownFull = _lang() === 'pt';
+    vimeoWrap.innerHTML = `<iframe src="https://player.vimeo.com/video/${media.id}?${media.h ? 'h=' + media.h + '&' : ''}title=0&byline=0&portrait=0&badge=0&autoplay=${_openPaused ? 0 : 1}&autopause=0&dnt=1&player_id=0&app_id=58479" allow="autoplay; ${ownFull ? '' : 'fullscreen; '}picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" ${ownFull ? '' : 'allowfullscreen '}title="${cmods(c)[mod]}"></iframe>`;
     vimeoWrap.insertAdjacentHTML('beforeend', `<div class="replay-veil"><p class="veil-note"></p><button class="btn btn-primary btn-sm" data-action="replay-lesson">↺ ${t('watch_again')}</button></div>`);
+    if (ownFull) vimeoWrap.insertAdjacentHTML('beforeend', `<button class="vw-fs" type="button" data-action="player-full" aria-label="${t('full_screen')}" title="${t('full_screen')}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>`);
     armVimeo(c, mod);
   } else {
     if (watchEv) watchEv.method = 'video-timeupdate';
@@ -5939,11 +5944,35 @@ function armSubs(c, mod) {
     pl.on('play', d => { run = true; mark(d); }); pl.on('pause', d => { run = false; mark(d); });
     pl.on('bufferstart', () => { run = false; }); pl.on('bufferend', () => { at = performance.now(); run = true; });
     pl.on('playbackratechange', d => { if (d && d.playbackRate) rate = d.playbackRate; });
-    pl.on('fullscreenchange', d => { const full = !!(d && d.fullscreen); el.hidden = full; track(full); });
+    /* Vimeo's own captions stay off, full screen included: they come in a black box (see vimeoWrap above) */
     pl.getPaused().then(p => { run = !p; at = performance.now(); }).catch(() => {});
     track(false);
   }).catch(() => {});
 }
+/* the academy's full screen: the real one where the browser allows it on an element, otherwise (iPhone) the
+   player fills the window. Either way our subtitles stay on top. */
+function playerFull(on) {
+  const w = vimeoWrap, fsEl = document.fullscreenElement || document.webkitFullscreenElement;
+  const isOn = !!fsEl || w.classList.contains('vw-full');
+  if (on === undefined) on = !isOn;
+  if (on) {
+    const req = w.requestFullscreen || w.webkitRequestFullscreen;
+    const pseudo = () => { w.classList.add('vw-full'); document.documentElement.classList.add('vw-full-on'); playerFullSync(); };
+    if (req) { try { const r = req.call(w); if (r && r.catch) r.catch(pseudo); } catch (e) { pseudo(); } } else pseudo();
+  } else {
+    if (fsEl) { try { (document.exitFullscreen || document.webkitExitFullscreen).call(document); } catch (e) {} }
+    w.classList.remove('vw-full'); document.documentElement.classList.remove('vw-full-on'); playerFullSync();
+  }
+}
+function playerFullSync() {
+  const b = vimeoWrap.querySelector('.vw-fs'); if (!b) return;
+  const on = (document.fullscreenElement || document.webkitFullscreenElement) === vimeoWrap || vimeoWrap.classList.contains('vw-full');
+  vimeoWrap.classList.toggle('is-full', on);
+  b.setAttribute('aria-label', t(on ? 'exit_full_screen' : 'full_screen')); b.title = t(on ? 'exit_full_screen' : 'full_screen');
+}
+document.addEventListener('fullscreenchange', playerFullSync);
+document.addEventListener('webkitfullscreenchange', playerFullSync);
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && vimeoWrap && vimeoWrap.classList.contains('vw-full')) playerFull(false); });
 function armVimeo(c, mod) {
   loadVimeoSDK().then(() => {
     const ifr = vimeoWrap.querySelector('iframe');
@@ -8879,6 +8908,7 @@ document.addEventListener('click', e => {
     }
     case 'open-reviews': openReviewSession(); break;
     case 'daily-dismiss': S.dailyDismissed = el.dataset.day; save(); render(); break;
+    case 'player-full': { playerFull(); break; }
     case 'replay-lesson': { vimeoWrap.classList.remove('ended'); try { vimeoPlayer && vimeoPlayer.setCurrentTime(0).then(() => vimeoPlayer.play()).catch(() => {}); } catch (e) {} break; }
     case 'ask-moment': {
       const am = $('#askModal'); if (am) { window._askReturn = am.classList.contains('open'); am.classList.remove('open'); } setTutorOpen(false);

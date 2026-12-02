@@ -1,5 +1,5 @@
 {
- "generatedAt": 1795716354789,
+ "generatedAt": 1796208318683,
  "nodes": [
   {
    "id": "course:alignment-journey",
@@ -809,6 +809,15 @@
    "id": "concept:variety",
    "kind": "concept",
    "title": "variety"
+  },
+  {
+   "id": "module:growth-journey:10",
+   "kind": "module",
+   "title": "The Growth Journey · Introduction",
+   "course": "growth-journey",
+   "mod": 10,
+   "url": "https://academy.edenrise.com/#/play/growth-journey/10",
+   "seconds": 90
   },
   {
    "id": "course:land-team-journey",
@@ -2609,6 +2618,24 @@
    "w": 1
   },
   {
+   "from": "module:growth-journey:10",
+   "to": "course:growth-journey",
+   "rel": "in",
+   "w": 1
+  },
+  {
+   "from": "module:growth-journey:10",
+   "to": "concept:leadership",
+   "rel": "about",
+   "w": 1
+  },
+  {
+   "from": "module:growth-journey:10",
+   "to": "concept:yourself",
+   "rel": "about",
+   "w": 1
+  },
+  {
    "from": "module:land-team-journey:0",
    "to": "course:land-team-journey",
    "rel": "in",
@@ -4274,13 +4301,13 @@
  "stats": {
   "nodes": {
    "course": 5,
-   "module": 37,
+   "module": 38,
    "reel": 5,
    "concept": 198
   },
   "edges": {
-   "in": 37,
-   "about": 339,
+   "in": 38,
+   "about": 341,
    "deeper": 5,
    "beside": 7,
    "related": 24,

@@ -1,5 +1,5 @@
 {
- "generatedAt": 1795716354675,
+ "generatedAt": 1796208318242,
  "courses": {
   "alignment-journey": {
    "title": "The ADEN Alignment Journey",
@@ -1142,35 +1142,75 @@
       {
        "t0": 22,
        "teaches": "According to the lesson, what do you gain by understanding what drives you?",
-       "audit": "unaudited"
+       "audit": "verified"
       },
       {
        "t0": 37,
        "teaches": "What happens when certainty becomes too important to someone?",
-       "audit": "unaudited"
+       "audit": "verified"
       },
       {
        "t0": 127,
        "teaches": "Instead of asking \"Do people notice me?\", which question does the lesson suggest?",
-       "audit": "unaudited"
+       "audit": "verified"
       },
       {
        "t0": 181,
        "teaches": "Your work has started to feel repetitive. What does the lesson suggest you ask yourself?",
-       "audit": "unaudited"
+       "audit": "verified"
       },
       {
        "t0": 150,
        "teaches": "A teammate sees a problem but says nothing, because they do not want anyone to be upset with them. What does the lesson ",
-       "audit": "unaudited"
+       "audit": "verified"
       },
       {
-       "t0": 75,
+       "t0": 86,
        "teaches": "A colleague keeps changing a process that was introduced only last week, because the routine bores them. What does the l",
-       "audit": "unaudited"
+       "audit": "verified"
       }
      ],
      "questions": 6
+    },
+    {
+     "mod": 10,
+     "title": "The Growth Journey · Introduction",
+     "language": "en",
+     "translated": null,
+     "segments": 15,
+     "chars": 1478,
+     "durationSec": 90,
+     "capability": "leadership",
+     "tags": [
+      "leadership",
+      "yourself"
+     ],
+     "regime": null,
+     "summary": "Welcome back. And well done. You've come a long way already. You've looked at how we think, how we take responsibility, how we keep our word to each other. That's the foundation. And a foundation is there for a reason: so you can build something on it. So now ",
+     "url": "https://academy.edenrise.com/#/play/growth-journey/10",
+     "moments": [
+      {
+       "t0": 18,
+       "teaches": "According to John, what is this part of the journey mostly about?",
+       "audit": "verified"
+      },
+      {
+       "t0": 34,
+       "teaches": "What does John's tree picture say about real growth?",
+       "audit": "verified"
+      },
+      {
+       "t0": 48,
+       "teaches": "A lesson in this journey makes you feel uncomfortable. What does John suggest?",
+       "audit": "verified"
+      },
+      {
+       "t0": 60,
+       "teaches": "How does John suggest you use what you learn here?",
+       "audit": "verified"
+      }
+     ],
+     "questions": 4
     }
    ]
   },
