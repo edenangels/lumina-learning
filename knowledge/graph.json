@@ -1,5 +1,5 @@
 {
- "generatedAt": 1796208318683,
+ "generatedAt": 1796379793343,
  "nodes": [
   {
    "id": "course:alignment-journey",
@@ -820,6 +820,50 @@
    "seconds": 90
   },
   {
+   "id": "module:growth-journey:11",
+   "kind": "module",
+   "title": "The Governor Within",
+   "course": "growth-journey",
+   "mod": 11,
+   "url": "https://academy.edenrise.com/#/play/growth-journey/11",
+   "seconds": 340
+  },
+  {
+   "id": "concept:capable",
+   "kind": "concept",
+   "title": "capable"
+  },
+  {
+   "id": "concept:governor",
+   "kind": "concept",
+   "title": "governor"
+  },
+  {
+   "id": "concept:begin",
+   "kind": "concept",
+   "title": "begin"
+  },
+  {
+   "id": "concept:resistance",
+   "kind": "concept",
+   "title": "resistance"
+  },
+  {
+   "id": "concept:becomes",
+   "kind": "concept",
+   "title": "becomes"
+  },
+  {
+   "id": "concept:difficulty",
+   "kind": "concept",
+   "title": "difficulty"
+  },
+  {
+   "id": "concept:capacity",
+   "kind": "concept",
+   "title": "capacity"
+  },
+  {
    "id": "course:land-team-journey",
    "kind": "course",
    "title": "Above the Line"
@@ -1097,16 +1141,6 @@
    "title": "appreciate"
   },
   {
-   "id": "concept:becomes",
-   "kind": "concept",
-   "title": "becomes"
-  },
-  {
-   "id": "concept:begin",
-   "kind": "concept",
-   "title": "begin"
-  },
-  {
    "id": "concept:notice",
    "kind": "concept",
    "title": "notice"
@@ -1327,11 +1361,6 @@
    "id": "concept:solution",
    "kind": "concept",
    "title": "solution"
-  },
-  {
-   "id": "concept:difficulty",
-   "kind": "concept",
-   "title": "difficulty"
   },
   {
    "id": "concept:creates",
@@ -2636,6 +2665,66 @@
    "w": 1
   },
   {
+   "from": "module:growth-journey:11",
+   "to": "course:growth-journey",
+   "rel": "in",
+   "w": 1
+  },
+  {
+   "from": "module:growth-journey:11",
+   "to": "concept:leadership",
+   "rel": "about",
+   "w": 1
+  },
+  {
+   "from": "module:growth-journey:11",
+   "to": "concept:capable",
+   "rel": "about",
+   "w": 1
+  },
+  {
+   "from": "module:growth-journey:11",
+   "to": "concept:yourself",
+   "rel": "about",
+   "w": 1
+  },
+  {
+   "from": "module:growth-journey:11",
+   "to": "concept:governor",
+   "rel": "about",
+   "w": 1
+  },
+  {
+   "from": "module:growth-journey:11",
+   "to": "concept:begin",
+   "rel": "about",
+   "w": 1
+  },
+  {
+   "from": "module:growth-journey:11",
+   "to": "concept:resistance",
+   "rel": "about",
+   "w": 1
+  },
+  {
+   "from": "module:growth-journey:11",
+   "to": "concept:becomes",
+   "rel": "about",
+   "w": 1
+  },
+  {
+   "from": "module:growth-journey:11",
+   "to": "concept:difficulty",
+   "rel": "about",
+   "w": 1
+  },
+  {
+   "from": "module:growth-journey:11",
+   "to": "concept:capacity",
+   "rel": "about",
+   "w": 1
+  },
+  {
    "from": "module:land-team-journey:0",
    "to": "course:land-team-journey",
    "rel": "in",
@@ -3740,6 +3829,12 @@
    "w": 0.471
   },
   {
+   "from": "reel:raise-the-energy",
+   "to": "module:growth-journey:11",
+   "rel": "beside",
+   "w": 0.278
+  },
+  {
    "from": "reel:safe-to-speak",
    "to": "module:land-team-journey:7",
    "rel": "beside",
@@ -4301,15 +4396,15 @@
  "stats": {
   "nodes": {
    "course": 5,
-   "module": 38,
+   "module": 39,
    "reel": 5,
-   "concept": 198
+   "concept": 202
   },
   "edges": {
-   "in": 38,
-   "about": 341,
+   "in": 39,
+   "about": 350,
    "deeper": 5,
-   "beside": 7,
+   "beside": 8,
    "related": 24,
    "similar": 67
   }

@@ -5928,7 +5928,8 @@ function armSubs(c, mod) {
   armSubs._idx.then(ix => (ix[lang] || []).includes(c.id + ':' + mod) ? fetch(`media/subtitles/${c.id}/m${mod}.${lang}.json`).then(r => r.ok ? r.json() : null) : null).then(j => {
     if (!j || !Array.isArray(j.cues) || String(j.vimeoId) !== String(media.id)) return;
     if (pl !== vimeoPlayer || !playing || playing.courseId !== c.id || playing.mod !== mod) return;
-    const el = document.createElement('div'); el.className = 'sub-ov'; vimeoWrap.appendChild(el);
+    /* a film with its own words on screen can ask for the subtitles at the top ("pos": "top" in its file) */
+    const el = document.createElement('div'); el.className = 'sub-ov' + (j.pos === 'top' ? ' top' : ''); vimeoWrap.appendChild(el);
     const track = on => { try { (on ? pl.enableTextTrack(lang) : pl.disableTextTrack()).catch(() => {}); } catch (e) {} };
     let at = 0, sec = 0, run = false, rate = 1, k = -2;
     const show = () => {

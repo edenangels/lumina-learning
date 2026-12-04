@@ -1,5 +1,5 @@
 {
- "generatedAt": 1796208318242,
+ "generatedAt": 1796379792880,
  "courses": {
   "alignment-journey": {
    "title": "The ADEN Alignment Journey",
@@ -1177,8 +1177,8 @@
      "title": "The Growth Journey · Introduction",
      "language": "en",
      "translated": null,
-     "segments": 15,
-     "chars": 1478,
+     "segments": 14,
+     "chars": 1479,
      "durationSec": 90,
      "capability": "leadership",
      "tags": [
@@ -1205,8 +1205,55 @@
        "audit": "verified"
       },
       {
-       "t0": 60,
+       "t0": 61,
        "teaches": "How does John suggest you use what you learn here?",
+       "audit": "verified"
+      }
+     ],
+     "questions": 4
+    },
+    {
+     "mod": 11,
+     "title": "The Governor Within",
+     "language": "en",
+     "translated": null,
+     "segments": 56,
+     "chars": 4418,
+     "durationSec": 340,
+     "capability": "leadership",
+     "tags": [
+      "leadership",
+      "capable",
+      "yourself",
+      "governor",
+      "begin",
+      "resistance",
+      "becomes",
+      "difficulty",
+      "capacity"
+     ],
+     "regime": null,
+     "summary": "What if your greatest limitation isn't your ability, but what you've conditioned yourself to believe about your ability? David Goggins speaks about a fascinating concept called the governor. In an engine, a governor restricts performance.",
+     "url": "https://academy.edenrise.com/#/play/growth-journey/11",
+     "moments": [
+      {
+       "t0": 14,
+       "teaches": "In the lesson, what does a governor do in an engine?",
+       "audit": "verified"
+      },
+      {
+       "t0": 40,
+       "teaches": "What danger does the lesson describe when we repeat “I'll do it tomorrow” often enough?",
+       "audit": "verified"
+      },
+      {
+       "t0": 148,
+       "teaches": "You have to have a difficult conversation with a colleague. What attitude does the lesson suggest?",
+       "audit": "verified"
+      },
+      {
+       "t0": 246,
+       "teaches": "According to the lesson, why does recovery matter when you take on difficult things?",
        "audit": "verified"
       }
      ],

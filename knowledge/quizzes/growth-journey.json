@@ -1753,12 +1753,134 @@
      ],
      "why": "Não tem de mudar tudo. Uma coisa de cada vez: experimente e repare no que muda no trabalho, em casa e na forma como vê as pessoas."
     },
-    "t0": 60,
+    "t0": 61,
     "type": "application",
     "gen": true,
     "model": "claude-opus-5-5",
     "src": "whisper-large-v3 + script",
     "generatedAt": 1796208293336,
+    "verified": true
+   }
+  ],
+  "11": [
+   {
+    "a": 2,
+    "en": {
+     "q": "In the lesson, what does a governor do in an engine?",
+     "opts": [
+      "It makes the engine run faster",
+      "It cools the engine down",
+      "It limits performance below a set threshold",
+      "It measures how much fuel is used"
+     ],
+     "why": "A governor restricts performance: it stops the engine from going beyond a predetermined threshold. Our minds do something similar."
+    },
+    "pt": {
+     "q": "Na lição, o que faz o regulador num motor?",
+     "opts": [
+      "Faz o motor andar mais depressa",
+      "Arrefece o motor",
+      "Limita o desempenho abaixo de um limite definido",
+      "Mede quanto combustível se gasta"
+     ],
+     "why": "O regulador limita o desempenho: impede o motor de ir além de um limite predefinido. A nossa mente faz algo parecido."
+    },
+    "t0": 14,
+    "type": "recall",
+    "gen": true,
+    "model": "claude-opus-5-5",
+    "src": "whisper-large-v3 + script",
+    "generatedAt": 1796379792804,
+    "verified": true
+   },
+   {
+    "a": 0,
+    "en": {
+     "q": "What danger does the lesson describe when we repeat “I'll do it tomorrow” often enough?",
+     "opts": [
+      "We mistake our conditioning for our identity",
+      "We get tired more quickly",
+      "Other people stop trusting us",
+      "We forget our goals completely"
+     ],
+     "why": "Repeat these negotiations often enough and we begin to mistake our conditioning for our identity, and our experience for our potential."
+    },
+    "pt": {
+     "q": "Que perigo descreve a lição quando repetimos “faço amanhã” vezes suficientes?",
+     "opts": [
+      "Confundimos o nosso condicionamento com a nossa identidade",
+      "Cansamo-nos mais depressa",
+      "Os outros deixam de confiar em nós",
+      "Esquecemos completamente os objetivos"
+     ],
+     "why": "Repetindo estas negociações vezes suficientes, começamos a confundir o nosso condicionamento com a nossa identidade, e a nossa experiência com o nosso potencial."
+    },
+    "t0": 40,
+    "type": "recall",
+    "gen": true,
+    "model": "claude-opus-5-5",
+    "src": "whisper-large-v3 + script",
+    "generatedAt": 1796379792804,
+    "verified": true
+   },
+   {
+    "a": 3,
+    "en": {
+     "q": "You have to have a difficult conversation with a colleague. What attitude does the lesson suggest?",
+     "opts": [
+      "Put it off until you feel ready",
+      "Get it over with as fast as possible",
+      "Let someone else handle it",
+      "Approach it with curiosity about the courage it can build in you"
+     ],
+     "why": "Approach a difficult conversation not with resentment, but with curiosity about the courage it might develop within you. The challenge stays the same; your relationship with it changes."
+    },
+    "pt": {
+     "q": "Tem de ter uma conversa difícil com um colega. Que atitude sugere a lição?",
+     "opts": [
+      "Adiá-la até se sentir pronto",
+      "Despachá-la o mais depressa possível",
+      "Deixar outra pessoa tratar disso",
+      "Encará-la com curiosidade pela coragem que pode desenvolver em si"
+     ],
+     "why": "Encare uma conversa difícil não com ressentimento, mas com curiosidade pela coragem que ela pode desenvolver em si. O desafio é o mesmo; muda a sua relação com ele."
+    },
+    "t0": 148,
+    "type": "scenario",
+    "gen": true,
+    "model": "claude-opus-5-5",
+    "src": "whisper-large-v3 + script",
+    "generatedAt": 1796379792804,
+    "verified": true
+   },
+   {
+    "a": 1,
+    "en": {
+     "q": "According to the lesson, why does recovery matter when you take on difficult things?",
+     "opts": [
+      "It does not: more pressure is always better",
+      "Resistance without recovery breaks you down; the aim is to live well, not to suffer well",
+      "Recovery is only for athletes",
+      "It lets you avoid difficulty altogether"
+     ],
+     "why": "Resistance is not destruction. A muscle overloaded without recovery breaks down, and so do we. The aim is strength in service of life, not at the expense of it."
+    },
+    "pt": {
+     "q": "Segundo a lição, porque é importante a recuperação quando enfrenta coisas difíceis?",
+     "opts": [
+      "Não é: mais pressão é sempre melhor",
+      "Resistência sem recuperação desgasta-nos; o objetivo é viver bem, não sofrer bem",
+      "A recuperação é só para atletas",
+      "Permite evitar a dificuldade por completo"
+     ],
+     "why": "Resistência não é destruição. Um músculo sobrecarregado sem recuperação acaba por ceder, e connosco é igual. O objetivo é força ao serviço da vida, não à custa dela."
+    },
+    "t0": 246,
+    "type": "application",
+    "gen": true,
+    "model": "claude-opus-5-5",
+    "src": "whisper-large-v3 + script",
+    "generatedAt": 1796379792804,
     "verified": true
    }
   ]

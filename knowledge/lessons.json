@@ -1385,7 +1385,7 @@
      "pt": "Da base para ir mais fundo"
     },
     {
-     "t": 17,
+     "t": 18,
      "en": "Who you are while you do it",
      "pt": "Quem é enquanto o faz"
     },
@@ -1400,14 +1400,52 @@
      "pt": "Curiosidade, honestidade e gentileza"
     },
     {
-     "t": 60,
+     "t": 61,
      "en": "One thing at a time",
      "pt": "Uma coisa de cada vez"
     },
     {
-     "t": 70,
+     "t": 71,
      "en": "Let's go deeper together",
      "pt": "Vamos mais fundo, juntos"
+    }
+   ]
+  },
+  "11": {
+   "summary": {
+    "en": "Like the governor that keeps an engine below its limit, our minds start braking long before our real limits, and repeated excuses turn conditioning into identity. Character grows like a muscle: through meaningful resistance, with recovery. The lesson asks you to change your relationship with difficulty, do one meaningful thing each day that yesterday's you would have avoided, and let that capacity compound, without confusing resistance with destruction.",
+    "pt": "Como o regulador que mantém um motor abaixo do seu limite, a nossa mente começa a travar muito antes dos verdadeiros limites, e as desculpas repetidas transformam o condicionamento em identidade. O carácter cresce como um músculo: com resistência com sentido e com recuperação. A lição pede-lhe que mude a sua relação com a dificuldade, faça todos os dias uma coisa com sentido que a sua versão de ontem teria evitado e deixe essa capacidade acumular-se, sem confundir resistência com destruição."
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "en": "The governor in an engine, and in us",
+     "pt": "O regulador no motor, e em nós"
+    },
+    {
+     "t": 53,
+     "en": "Recalibrating: how a muscle grows",
+     "pt": "Recalibrar: como cresce um músculo"
+    },
+    {
+     "t": 128,
+     "en": "Your relationship with difficulty",
+     "pt": "A sua relação com a dificuldade"
+    },
+    {
+     "t": 188,
+     "en": "Compounding over days and years",
+     "pt": "Acumular ao longo de dias e anos"
+    },
+    {
+     "t": 246,
+     "en": "Resistance is not destruction",
+     "pt": "Resistência não é destruição"
+    },
+    {
+     "t": 285,
+     "en": "Begin with the ordinary",
+     "pt": "Comece pelo dia a dia"
     }
    ]
   }

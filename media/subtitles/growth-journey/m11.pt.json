@@ -1,0 +1,450 @@
+{
+ "language": "pt",
+ "vimeoId": "1251705273",
+ "module": 11,
+ "title": "The Governor Within",
+ "source": "script translation (European Portuguese), timed on the recording",
+ "pos": "top",
+ "cues": [
+  {
+   "t0": 0.06,
+   "t1": 3.73,
+   "text": "E se a sua maior limitação\nnão for a sua capacidade,"
+  },
+  {
+   "t0": 3.73,
+   "t1": 8.6,
+   "text": "mas aquilo em que se condicionou a\nacreditar sobre a sua capacidade?"
+  },
+  {
+   "t0": 8.6,
+   "t1": 13.52,
+   "text": "David Goggins fala de um conceito\nfascinante: o regulador."
+  },
+  {
+   "t0": 14.16,
+   "t1": 18.16,
+   "text": "Num motor, o regulador\nlimita o desempenho."
+  },
+  {
+   "t0": 18.16,
+   "t1": 23.67,
+   "text": "Impede o motor de funcionar\nacima de um limite predefinido."
+  },
+  {
+   "t0": 23.67,
+   "t1": 26.72,
+   "text": "Os seres humanos têm algo muito parecido."
+  },
+  {
+   "t0": 26.72,
+   "t1": 30.47,
+   "text": "Muito antes de chegarmos aos\nnossos verdadeiros limites,"
+  },
+  {
+   "t0": 30.47,
+   "t1": 32.55,
+   "text": "a nossa mente começa a travar."
+  },
+  {
+   "t0": 32.55,
+   "t1": 33.58,
+   "text": "Já chega."
+  },
+  {
+   "t0": 33.58,
+   "t1": 34.88,
+   "text": "Faço amanhã."
+  },
+  {
+   "t0": 34.88,
+   "t1": 37.31,
+   "text": "Eu não sou esse tipo de pessoa."
+  },
+  {
+   "t0": 37.31,
+   "t1": 43.3,
+   "text": "E quando repetimos estas negociações\nvezes suficientes, acontece algo perigoso."
+  },
+  {
+   "t0": 43.3,
+   "t1": 47.55,
+   "text": "Começamos a confundir o nosso\ncondicionamento com a nossa identidade."
+  },
+  {
+   "t0": 47.55,
+   "t1": 53.49,
+   "text": "Confundimos os limites da nossa experiência\ncom os limites do nosso potencial."
+  },
+  {
+   "t0": 53.49,
+   "t1": 56.96,
+   "text": "Mas e se pudéssemos\nrecalibrar esse regulador?"
+  },
+  {
+   "t0": 58.4,
+   "t1": 60.62,
+   "text": "Pense em como um músculo cresce."
+  },
+  {
+   "t0": 60.62,
+   "t1": 64.56,
+   "text": "Introduza resistência, e o\nsangue corre para o músculo."
+  },
+  {
+   "t0": 64.56,
+   "t1": 69.68,
+   "text": "Ele expande-se. Desafiamo-lo para\nlá daquilo a que se habituou."
+  },
+  {
+   "t0": 69.68,
+   "t1": 73.28,
+   "text": "Com alimento e recuperação,\no corpo adapta-se."
+  },
+  {
+   "t0": 73.28,
+   "t1": 75.07,
+   "text": "Fica mais forte."
+  },
+  {
+   "t0": 75.07,
+   "t1": 79.6,
+   "text": "A resistência de ontem\ntorna-se a capacidade de hoje."
+  },
+  {
+   "t0": 80.24,
+   "t1": 83.36,
+   "text": "O nosso carácter\ndesenvolve-se da mesma forma."
+  },
+  {
+   "t0": 83.36,
+   "t1": 86.88,
+   "text": "A coragem desenvolve-se na incerteza."
+  },
+  {
+   "t0": 86.88,
+   "t1": 90.08,
+   "text": "A paciência, na frustração."
+  },
+  {
+   "t0": 90.08,
+   "t1": 96.32,
+   "text": "A disciplina, na tensão entre o que\ntencionamos fazer e o que nos apetece fazer."
+  },
+  {
+   "t0": 96.32,
+   "t1": 99.28,
+   "text": "Não são simplesmente qualidades que temos."
+  },
+  {
+   "t0": 99.28,
+   "t1": 101.84,
+   "text": "São capacidades que cultivamos."
+  },
+  {
+   "t0": 101.84,
+   "t1": 107.57,
+   "text": "E, quer nos apercebamos quer não,\nestamos constantemente a condicionar-nos."
+  },
+  {
+   "t0": 107.57,
+   "t1": 111.61,
+   "text": "Sempre que fugimos de uma\ndificuldade sem necessidade,"
+  },
+  {
+   "t0": 111.61,
+   "t1": 113.85,
+   "text": "reforçamos o hábito de fugir."
+  },
+  {
+   "t0": 113.85,
+   "t1": 118.01,
+   "text": "Sempre que cumprimos um\ncompromisso apesar do desconforto,"
+  },
+  {
+   "t0": 118.01,
+   "t1": 121.6,
+   "text": "fortalecemos a nossa\ncapacidade de ir até ao fim."
+  },
+  {
+   "t0": 121.6,
+   "t1": 124.08,
+   "text": "Os dois caminhos acumulam-se."
+  },
+  {
+   "t0": 124.08,
+   "t1": 126.64,
+   "text": "Um encolhe o nosso mundo, pouco a pouco."
+  },
+  {
+   "t0": 126.64,
+   "t1": 128.5,
+   "text": "O outro alarga-o."
+  },
+  {
+   "t0": 128.5,
+   "t1": 134.48,
+   "text": "É aqui que a nossa relação com a\ndificuldade se torna tão importante."
+  },
+  {
+   "t0": 135.52,
+   "t1": 138.07,
+   "text": "Não acredito que precisemos de\nnos apaixonar pelo sofrimento."
+  },
+  {
+   "t0": 138.07,
+   "t1": 144.22,
+   "text": "Mas podemos apaixonar-nos por aquilo que\na dificuldade com sentido produz em nós."
+  },
+  {
+   "t0": 144.22,
+   "t1": 146.8,
+   "text": "Há uma enorme diferença."
+  },
+  {
+   "t0": 147.66,
+   "t1": 152.31,
+   "text": "Imagine encarar uma conversa\ndifícil não com ressentimento,"
+  },
+  {
+   "t0": 152.31,
+   "t1": 157.44,
+   "text": "mas com curiosidade pela coragem\nque ela pode desenvolver em si."
+  },
+  {
+   "t0": 157.58,
+   "t1": 165.94,
+   "text": "Imagine encarar um projeto exigente como uma oportunidade\npara alargar a sua capacidade intelectual e emocional."
+  },
+  {
+   "t0": 166.56,
+   "t1": 168.78,
+   "text": "O desafio não mudou."
+  },
+  {
+   "t0": 168.78,
+   "t1": 171.44,
+   "text": "Foi a sua relação com ele que mudou."
+  },
+  {
+   "t0": 172.44,
+   "t1": 176.48,
+   "text": "Em vez de perguntar constantemente\ncomo pode tornar a vida mais fácil,"
+  },
+  {
+   "t0": 176.48,
+   "t1": 179.42,
+   "text": "comece a perguntar como se\npode tornar mais capaz."
+  },
+  {
+   "t0": 180.26,
+   "t1": 184.03,
+   "text": "Porque, paradoxalmente, à\nmedida que se torna mais capaz,"
+  },
+  {
+   "t0": 184.03,
+   "t1": 187.14,
+   "text": "grande parte da vida fica\nde facto mais fácil."
+  },
+  {
+   "t0": 188.0,
+   "t1": 191.8,
+   "text": "Agora imagine cultivar esta\natitude todos os dias."
+  },
+  {
+   "t0": 191.8,
+   "t1": 196.82,
+   "text": "Fazer uma coisa com sentido que a\nsua versão de ontem teria evitado."
+  },
+  {
+   "t0": 197.78,
+   "t1": 201.22,
+   "text": "Ao fim de uma semana, a\ndiferença pode mal se notar."
+  },
+  {
+   "t0": 202.46,
+   "t1": 204.92,
+   "text": "Ao fim de um mês, algo começa a mudar."
+  },
+  {
+   "t0": 205.62,
+   "t1": 206.44,
+   "text": "Ao fim de um ano,"
+  },
+  {
+   "t0": 206.44,
+   "t1": 209.84,
+   "text": "pode descobrir uma relação completamente\ndiferente com a dificuldade."
+  },
+  {
+   "t0": 209.84,
+   "t1": 212.09,
+   "text": "Mas imagine cinco anos."
+  },
+  {
+   "t0": 212.09,
+   "t1": 213.28,
+   "text": "Dez anos."
+  },
+  {
+   "t0": 213.84,
+   "t1": 216.2,
+   "text": "Não está simplesmente\na acumular conquistas."
+  },
+  {
+   "t0": 217.02,
+   "t1": 222.98,
+   "text": "Está a acumular a capacidade da\npessoa que produz essas conquistas."
+  },
+  {
+   "t0": 223.92,
+   "t1": 228.44,
+   "text": "E cada nova capacidade abre portas\nque antes lhe estavam fechadas."
+  },
+  {
+   "t0": 228.54,
+   "t1": 231.72,
+   "text": "O seu mundo começa a\ncrescer porque você cresceu."
+  },
+  {
+   "t0": 232.44,
+   "t1": 238.88,
+   "text": "Talvez uma das maiores alegrias de ser humano seja\na oportunidade de nos surpreendermos a nós próprios."
+  },
+  {
+   "t0": 239.48,
+   "t1": 244.84,
+   "text": "De estarmos num lugar da vida que uma versão\nanterior de nós mal conseguiria imaginar."
+  },
+  {
+   "t0": 245.92,
+   "t1": 247.92,
+   "text": "Mas há uma distinção importante."
+  },
+  {
+   "t0": 248.48,
+   "t1": 251.46,
+   "text": "Resistência não é o mesmo que destruição."
+  },
+  {
+   "t0": 252.16,
+   "t1": 256.92,
+   "text": "Um músculo sempre sobrecarregado,\nsem recuperação, acaba por ceder."
+  },
+  {
+   "t0": 256.92,
+   "t1": 258.34,
+   "text": "Connosco é igual."
+  },
+  {
+   "t0": 259.02,
+   "t1": 261.92,
+   "text": "O objetivo não é tornarmo-nos\nexcecionalmente bons a sofrer."
+  },
+  {
+   "t0": 261.89,
+   "t1": 264.15,
+   "text": "É tornarmo-nos excecionalmente\ncapazes de viver."
+  },
+  {
+   "t0": 264.15,
+   "t1": 267.93,
+   "text": "Mais fortes, mas também mais livres."
+  },
+  {
+   "t0": 267.93,
+   "t1": 273.45,
+   "text": "Mais disciplinados, mas\ntambém mais alegres."
+  },
+  {
+   "t0": 273.45,
+   "t1": 279.5,
+   "text": "Capazes de atravessar a adversidade,\nmas igualmente capazes de viver em paz."
+  },
+  {
+   "t0": 280.04,
+   "t1": 283.88,
+   "text": "Estamos a desenvolver força ao\nserviço da vida, não à custa dela."
+  },
+  {
+   "t0": 285.26,
+   "t1": 286.72,
+   "text": "Por isso, comece pelo dia a dia."
+  },
+  {
+   "t0": 286.72,
+   "t1": 288.14,
+   "text": "Cumpra a promessa."
+  },
+  {
+   "t0": 288.14,
+   "t1": 289.81,
+   "text": "Tenha a conversa."
+  },
+  {
+   "t0": 289.81,
+   "t1": 291.22,
+   "text": "Termine o que começou."
+  },
+  {
+   "t0": 291.33,
+   "t1": 293.26,
+   "text": "Faça aquela coisa com sentido\nque tem andado a evitar."
+  },
+  {
+   "t0": 294.44,
+   "t1": 297.96,
+   "text": "E quando essa voz conhecida\ncomeçar a negociar consigo,"
+  },
+  {
+   "t0": 297.96,
+   "t1": 303.78,
+   "text": "lembre-se de que pode ser o seu condicionamento\na falar, e não o seu verdadeiro potencial."
+  },
+  {
+   "t0": 304.68,
+   "t1": 306.68,
+   "text": "Não precisa de se transformar\nde um dia para o outro."
+  },
+  {
+   "t0": 307.48,
+   "t1": 311.04,
+   "text": "Precisa de transformar a sua\nrelação com aquilo que o desafia."
+  },
+  {
+   "t0": 311.04,
+   "t1": 315.73,
+   "text": "Porque a maior recompensa de fazer\ncoisas difíceis não é o que alcança."
+  },
+  {
+   "t0": 315.73,
+   "t1": 317.9,
+   "text": "É quem se torna."
+  },
+  {
+   "t0": 318.94,
+   "t1": 320.94,
+   "text": "Recalibre o seu regulador."
+  },
+  {
+   "t0": 321.34,
+   "t1": 323.26,
+   "text": "Abrace a resistência com sentido."
+  },
+  {
+   "t0": 324.44,
+   "t1": 328.32,
+   "text": "Apaixone-se pelo processo de se tornar."
+  },
+  {
+   "t0": 329.22,
+   "t1": 336.22,
+   "text": "E nunca se habitue tanto a quem é hoje que perca\na curiosidade sobre quem poderia ser amanhã."
+  },
+  {
+   "t0": 336.84,
+   "t1": 339.72,
+   "text": "Pode muito bem tornar-se\nalguém que o surpreende."
+  }
+ ]
+}

@@ -1,14 +1,14 @@
 {
  "module": 10,
  "title": "The Growth Journey · Introduction",
- "vimeoId": "1251987367",
- "vimeoName": "0. The Growth Journey - Introduction",
+ "vimeoId": "1252652491",
+ "vimeoName": "0. The Growth Journey - Introduction (Going Deeper: The Roots of Growth)",
  "language": "en",
  "durationSec": 91,
  "machineTranslated": false,
  "native": true,
- "source": "whisper-large-v3 checked against the script",
- "generatedAt": 1796208218527,
+ "source": "whisper-large-v3 aligned to the recorded script",
+ "generatedAt": 1796379612360,
  "segments": [
   {
    "t0": 0.96,
@@ -52,37 +52,32 @@
   },
   {
    "t0": 50.15,
-   "t1": 57.04,
+   "t1": 57.34,
    "text": "Some of it might feel uncomfortable. That's alright. That's usually a sign you're touching something that matters. Just stay curious."
   },
   {
-   "t0": 57.04,
-   "t1": 64.26,
-   "text": "Be honest with yourself. And be kind to yourself too. You don't have to change everything. Take one thing at a time. Try it."
+   "t0": 57.34,
+   "t1": 63.9,
+   "text": "Be honest with yourself. And be kind to yourself too. You don't have to change everything. Take one thing at a time."
   },
   {
    "t0": 64.26,
-   "t1": 69.71,
-   "text": "Notice what shifts, at work, at home, in the way you see the people around you."
+   "t1": 70.28,
+   "text": "Try it. Notice what shifts, at work, at home, in the way you see the people around you."
   },
   {
-   "t0": 69.71,
-   "t1": 73.71,
-   "text": "I've walked this road myself, and I've walked it with a lot of people."
+   "t0": 70.96,
+   "t1": 78.03,
+   "text": "I've walked this road myself, and I've walked it with a lot of people. Athletes, leaders, people just like you."
   },
   {
-   "t0": 73.71,
-   "t1": 77.65,
-   "text": "Athletes, leaders, people just like you."
-  },
-  {
-   "t0": 77.65,
-   "t1": 83.95,
+   "t0": 78.03,
+   "t1": 84.47,
    "text": "And every time, what I see is the same: when someone starts to understand themselves, they start to come alive."
   },
   {
-   "t0": 83.95,
-   "t1": 89.63,
+   "t0": 84.47,
+   "t1": 89.98,
    "text": "That's what I wish for you. So take a breath. Open up. And let's go deeper together."
   }
  ]

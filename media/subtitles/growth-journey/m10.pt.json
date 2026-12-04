@@ -1,9 +1,9 @@
 {
  "language": "pt",
- "vimeoId": "1251987367",
+ "vimeoId": "1252652491",
  "module": 10,
  "title": "The Growth Journey · Introduction",
- "source": "script translation (European Portuguese), timed on John's delivery",
+ "source": "script translation (European Portuguese), timed on the recording",
  "cues": [
   {
    "t0": 0.96,
@@ -112,77 +112,82 @@
   },
   {
    "t0": 52.3,
-   "t1": 55.4,
+   "t1": 56.02,
    "text": "Não faz mal. Normalmente é sinal de\nque estão a tocar em algo que importa."
   },
   {
-   "t0": 55.4,
-   "t1": 57.04,
+   "t0": 56.18,
+   "t1": 57.34,
    "text": "Mantenham a curiosidade."
   },
   {
-   "t0": 57.04,
-   "t1": 58.35,
+   "t0": 57.34,
+   "t1": 58.46,
    "text": "Sejam honestos convosco."
   },
   {
-   "t0": 58.35,
-   "t1": 60.32,
+   "t0": 58.48,
+   "t1": 60.94,
    "text": "E sejam também gentis convosco."
   },
   {
-   "t0": 60.32,
-   "t1": 61.73,
+   "t0": 60.94,
+   "t1": 62.26,
    "text": "Não têm de mudar tudo."
   },
   {
-   "t0": 61.73,
-   "t1": 63.51,
+   "t0": 62.26,
+   "t1": 63.9,
    "text": "Uma coisa de cada vez."
   },
   {
-   "t0": 63.51,
-   "t1": 66.89,
+   "t0": 64.26,
+   "t1": 67.59,
    "text": "Experimentem. Reparem no que\nmuda, no trabalho, em casa,"
   },
   {
-   "t0": 66.89,
-   "t1": 69.71,
+   "t0": 67.59,
+   "t1": 70.28,
    "text": "na forma como veem as\npessoas à vossa volta."
   },
   {
-   "t0": 69.71,
-   "t1": 73.71,
+   "t0": 70.96,
+   "t1": 74.42,
    "text": "Já percorri este caminho, e já\no percorri com muita gente."
   },
   {
-   "t0": 73.71,
-   "t1": 77.65,
+   "t0": 74.42,
+   "t1": 78.03,
    "text": "Atletas, líderes, pessoas como vocês."
   },
   {
-   "t0": 77.65,
-   "t1": 82.58,
+   "t0": 78.03,
+   "t1": 83.07,
    "text": "E de cada vez vejo o mesmo: quando alguém\ncomeça a compreender-se a si próprio,"
   },
   {
-   "t0": 82.58,
-   "t1": 83.95,
+   "t0": 83.07,
+   "t1": 84.47,
    "text": "começa a ganhar vida."
   },
   {
-   "t0": 83.95,
-   "t1": 85.55,
+   "t0": 84.47,
+   "t1": 85.91,
    "text": "É isso que vos desejo."
   },
   {
-   "t0": 85.55,
-   "t1": 87.68,
-   "text": "Por isso, respirem fundo. Abram-se."
+   "t0": 85.91,
+   "t1": 87.01,
+   "text": "Por isso, respirem fundo."
   },
   {
-   "t0": 87.68,
-   "t1": 89.63,
+   "t0": 87.01,
+   "t1": 88.06,
+   "text": "Abram-se."
+  },
+  {
+   "t0": 88.48,
+   "t1": 89.98,
    "text": "E vamos mais fundo, juntos."
   }
  ]
